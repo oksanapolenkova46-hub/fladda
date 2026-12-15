@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>О нас | News Board</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #111;
+            background: #fff;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .container {
+            width: 1180px;
+            max-width: 95%;
+            margin: 0 auto;
+        }
+
+        /* шапка */
+        .top-bar {
+            display: flex;
+            justify-content: flex-end;
+            gap: 30px;
+            padding: 15px 0 5px;
+            font-size: 14px;
+        }
+
+        .head-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+            border-bottom: 2px solid #111;
+        }
+
+        .head-row nav {
+            width: 35%;
+        }
+
+        .menu {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px 20px;
+        }
+
+        .menu a {
+            font-weight: bold;
+            font-size: 13px;
+            text-transform: uppercase;
+        }
+
+        .menu a:hover,
+        .menu a.current {
+            border-bottom: 2px solid #111;
+        }
+
+        .logo {
+            font-family: Georgia, serif;
+            font-size: 38px;
+            font-weight: bold;
+        }
+
+        .more {
+            width: 35%;
+            text-align: right;
+            font-size: 18px;
+        }
+
+        /* содержимое страницы */
+        .about {
+            width: 800px;
+            max-width: 100%;
+            margin: 0 auto;
+            padding: 20px 0 60px;
+        }
+
+        .about h1 {
+            font-family: Georgia, serif;
+            font-size: 44px;
+            margin: 40px 0 20px;
+        }
+
+        .about h2 {
+            font-family: Georgia, serif;
+            font-size: 28px;
+            margin: 40px 0 10px;
+        }
+
+        .about p,
+        .about li {
+            font-size: 18px;
+            line-height: 1.7;
+        }
+
+        .about ul {
+            padding-left: 22px;
+        }
+
+        .about li {
+            margin-bottom: 8px;
+        }
+
+        .note {
+            border-left: 5px solid #d4157a;
+            background: #f6f6f6;
+            padding: 5px 20px;
+            margin: 20px 0;
+        }
+
+        /* подвал */
+        .footer {
+            background: #111;
+            color: #ccc;
+            text-align: center;
+            padding: 30px 0;
+            font-size: 14px;
+        }
+
+        /* телефоны */
+        max-width: 800px {
+            .head-row {
+                flex-direction: column;
+                gap: 15px;
+            }
+            .head-row nav,
+            .more {
+                width: 100%;
+                text-align: center;
+            }
+            .menu {
+                justify-content: center;
+            }
+            .about h1 {
+                font-size: 34px;
+            }
+        }
+    </style>
+</head>
+<body>
+  <!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>О нас | News Board</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #111;
+            background: #fff;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .container {
+            width: 1180px;
+            max-width: 95%;
+            margin: 0 auto;
+        }
+
+        /* шапка */
+        .top-bar {
+            display: flex;
+            justify-content: flex-end;
+            gap: 30px;
+            padding: 15px 0 5px;
+            font-size: 14px;
+        }
+
+        .head-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+            border-bottom: 2px solid #111;
+        }
+
+        .head-row nav {
+            width: 35%;
+        }
+
+        .menu {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px 20px;
+        }
+
+        .menu a {
+            font-weight: bold;
+            font-size: 13px;
+            text-transform: uppercase;
+        }
+
+        .menu a:hover,
+        .menu a.current {
+            border-bottom: 2px solid #111;
+        }
+
+        .logo {
+            font-family: Georgia, serif;
+            font-size: 38px;
+            font-weight: bold;
+        }
+
+        .more {
+            width: 35%;
+            text-align: right;
+            font-size: 18px;
+        }
+
+        /* содержимое страницы */
+        .about {
+            width: 800px;
+            max-width: 100%;
+            margin: 0 auto;
+            padding: 20px 0 60px;
+        }
+
+        .about h1 {
+            font-family: Georgia, serif;
+            font-size: 44px;
+            margin: 40px 0 20px;
+        }
+
+        .about h2 {
+            font-family: Georgia, serif;
+            font-size: 28px;
+            margin: 40px 0 10px;
+        }
+
+        .about p,
+        .about li {
+            font-size: 18px;
+            line-height: 1.7;
+        }
+
+        .about ul {
+            padding-left: 22px;
+        }
+
+        .about li {
+            margin-bottom: 8px;
+        }
+
+        .note {
+            border-left: 5px solid #d4157a;
+            background: #f6f6f6;
+            padding: 5px 20px;
+            margin: 20px 0;
+        }
+
+        /* подвал */
+        .footer {
+            background: #111;
+            color: #ccc;
+            text-align: center;
+            padding: 30px 0;
+            font-size: 14px;
+        }
+
+        /* телефоны */
+        max-width: 800px {
+            .head-row {
+                flex-direction: column;
+                gap: 15px;
+            }
+            .head-row nav,
+            .more {
+                width: 100%;
+                text-align: center;
+            }
+            .menu {
+                justify-content: center;
+            }
+            .about h1 {
+                font-size: 34px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <div class="top-bar">
+            <a href="register.php">Вход / Регистрация</a>
+            <span>Язык: RU</span>
+        </div>
+
+        <div class="head-row">
+            <nav>
+                <ul class="menu">
+                    <li><a href="index.php">Главная</a></li>
+                    <li><a href="news.php">Новости</a></li>
+                    <li><a href="biography.php">Биография</a></li>
+                    <li><a href="concerts.php">Концерты</a></li>
+                    <li><a href="merch.php">Мерч</a></li>
+                    <li><a href="tracks.php">Треки / Альбомы</a></li>
+                    <li><a class="current" href="about.html">О нас</a></li>
+                </ul>
+            </nav>
+            <a class="logo" href="index.php">NEWS BOARD.</a>
+            <span class="more">☰ ЕЩЁ</span>
+        </div>
+    </div>
+</header>
+
+<main>
+    <div class="container">
+        <article class="about">
+
+            <h1>О нас</h1>
+
+            <p>News Board — неофициальный новостной канал, посвящённый певцу Gone.Fludd. Мы собрали в одном месте всё, что интересует слушателей: свежие новости, историю артиста, афишу выступлений, мерч и музыку. Проект сделан поклонниками для поклонников, поэтому здесь нет рекламных лозунгов и громких обещаний. Только то, что мы сами хотели бы найти на подобном сайте.</p>
+
+            <h2>Зачем появился сайт</h2>
+
+            <p>Информация об артисте обычно разбросана по социальным сетям, пабликам и видеоплатформам. Чтобы узнать о новом релизе, приходится листать несколько лент, а анонс тура легко пропустить среди сотен постов. Мы решили собрать главное на одной странице, оформить её как удобную газетную ленту и обновлять по мере появления новостей.</p>
+
+            <p>Название News Board напоминает доску объявлений: подошёл, посмотрел и за минуту нашёл нужное. Именно такой простоты мы добивались, когда придумывали структуру сайта и рисовали первые макеты на бумаге.</p>
+
+            <p>Наша цель проста: сделать так, чтобы любой слушатель, от случайного гостя до давнего фаната, мог за пару минут узнать, что происходит вокруг любимой музыки. Мы не гонимся за скоростью любой ценой и лучше выпустим заметку чуть позже, но с проверенными фактами.</p>
+
+            <h2>Что можно найти на сайте</h2>
+
+            <ul>
+                <li><b>Новости.</b> Главная страница открывается тремя заметками дня, а рядом лежит вкладка с популярными материалами. Полный архив собран в отдельной категории.</li>
+                <li><b>Биография.</b> Рассказ о пути артиста: с чего всё начиналось, как менялось звучание и чем он занят сейчас.</li>
+                <li><b>Концерты.</b> Афиша с городами, датами и ценами. Для каждого выступления есть страница выбора билетов и короткая форма регистрации.</li>
+                <li><b>Мерч.</b> Каталог одежды и аксессуаров с корзиной, куда удобно складывать понравившееся.</li>
+                <li><b>Треки и альбомы.</b> Релизы по годам. Список песен раскрывается по нажатию, чтобы страница не превращалась в бесконечную простыню.</li>
+            </ul>
+
+            <h2>Как мы работаем</h2>
+
+            <p>Каждая заметка проходит простую проверку. Мы сверяем дату, название и источник, а слухи отделяем от подтверждённых фактов. Если известие пока не подтверждено, так и пишем. Ошибки исправляем сразу, как только о них узнаём.</p>
+
+            <p>Тексты мы пишем своими словами. Фотографии и обложки публикуем только со ссылкой на автора или первоисточник. Если кто-то из правообладателей попросит убрать материал, мы сделаем это без споров и долгих переписок.</p>
+
+            <h2>Важная оговорка</h2>
+
+            <div class="note">
+                <p>News Board не связан с самим артистом, его командой и лейблом. Мы не выступаем от их имени и не претендуем на официальный статус. Все названия, образы и произведения принадлежат их авторам.</p>
+            </div>
+
+            <h2>Наши принципы</h2>
+
+            <p>Мы уважаем и артиста, и тех, кто его слушает. Поэтому в заметках нет оскорблений, сплетен о личной жизни и попыток нажиться на чужом имени. Заголовки пишем так, чтобы они отражали суть, а не заманивали кликом. Если в заголовке стоит вопрос, ответ на него вы найдёте в самой заметке.</p>
+
+            <p>Мы не собираем лишних данных о посетителях. Форма регистрации просит только имя, почту и телефон, и нужна она лишь для оформления билетов.</p>
+
+            <h2>Как пользоваться сайтом</h2>
+
+            <p>Начните с главной страницы: там собраны самые свежие материалы. Меню в верхней части экрана ведёт в остальные разделы, а логотип в центре всегда возвращает назад. Если хотите узнать больше о конкретной новости, откройте раздел «Новости»: там каждая заметка показана полностью, с датой и рубрикой.</p>
+
+            <p>Планируете поход на выступление? Загляните в афишу, выберите город и количество билетов, затем заполните короткую форму. После этого появится окно с подтверждением покупки.</p>
+
+            <h2>Кто за этим стоит</h2>
+
+            <p>Над сайтом работают поклонники творчества Gone.Fludd. Одни собирают новости и пишут заметки, другие рисуют макеты и верстают страницы. Сайт построен на HTML, CSS, JavaScript и PHP, поэтому любую деталь можно улучшить, если у читателей появятся хорошие идеи.</p>
+
+            <p>Мы только начинаем и многое планируем добавить: подписку на рассылку, комментарии под заметками, фотогалерею с концертов и раздел с текстами интервью. Порядок зависит от того, чего больше всего захотят посетители.</p>
+
+            <h2>Связаться с нами</h2>
+
+            <p>Нашли ошибку, хотите предложить тему или поделиться новостью? Напишите нам, мы читаем каждое письмо. Адрес редакции: <b>news.board@example.com</b>.</p>
+
+            <p>Спасибо, что заглянули на News Board. Надеемся, вам здесь понравится, и вы будете возвращаться за новыми заметками.</p>
+
+        </article>
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <p>NEWS BOARD. — неофициальный новостной канал Gone.Fludd</p>
+        <p>Сайт сделан фанатами. Не является официальным ресурсом артиста.</p>
+    </div>
+</footer>
+
+</body>
+</html>
