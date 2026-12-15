@@ -28,25 +28,24 @@
     align-items:center;
     gap:6px;
   }
-
   .nav {
     display:flex;
     align-items:center;
     justify-content:space-between;
     padding-bottom:18px;
   }
-  .left {
-    display:flex;
-    gap:30px;
-    font-size:13px;
-    font-weight:bold;
-    letter-spacing:0.5px;
-    flex:1;
-  }
-  .left span {
+  .left a {
+    color:#111;
+    text-decoration:none;
     display:inline-flex;
     align-items:center;
     gap:4px;
+    padding-bottom:4px;
+    border-bottom:2px solid transparent;
+  }
+  .left a:hover,
+  .left a:active {
+    border-bottom:px solid 111; 
   }
   .logo {
     font-family: Georgia, 'Times New Roman', serif;
@@ -54,10 +53,38 @@
     font-weight:bold;
     text-align:center;
     flex:1;
+    text-decoration: none;
+    color:#111;
   }
+.dropdown {
+  position: relative;
+}
+.submenu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 160px;
+  background: #fff;
+  border: 1px solid #ddd;
+  list-style: none;
+  z-index: 10;
+}
+.submenu li a {
+  display: block;
+  padding: 10px 14px;
+  border-bottom: none;
+  font-weight: normal;
+}
+.submenu li a:hover {
+  background: #f2f2f2;
+}
+.dropdown:hover .submenu {
+  display: block;
+}
   .right {
     display:flex;
-    align-items:center;;
+    align-items:center;
     justify-content:flex-end;
     flex:1;
     font-size:16px;
