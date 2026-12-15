@@ -34,6 +34,14 @@
     justify-content:space-between;
     padding-bottom:18px;
   }
+  .left {
+    display: flex;
+    gap:30px;
+    font-size:13px;
+    font-weight:bolid;
+    letter-spacing:0.5px;
+    flex:1;
+  }
   .left a {
     color:#111;
     text-decoration:none;
