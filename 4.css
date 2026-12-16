@@ -1,191 +1,224 @@
- *{ margin:0; padding:0; box-sizing:border-box; }
-  body {
-    font-family: Arial, Helvetica, sans-serif;
-    color:#111;
-    background:#fff;
-  }
-  .page {
-    max-width:1024px;
-    margin:0 auto;
-    padding:0 40px;
-  }
+* { margin:0; padding:0; box-sizing:border-box; }
 
-  svg {
-    vertical-align: middle;
-  }
-
-  /* top nav */
-  .top {
-    display:flex;
-    justify-content:flex-end;
-    gap:24px;
-    padding:14px 0 10px 0;
-    font-size:13px;
-    color:#333;
-  }
-  .top span {
-    display:inline-flex;
-    align-items:center;
-    gap:6px;
-  }
-  .nav {
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    padding-bottom:18px;
-  }
-  .left {
-    display: flex;
-    gap:30px;
-    font-size:13px;
-    font-weight:bolid;
-    letter-spacing:0.5px;
-    flex:1;
-  }
-  .left a {
-    color:#111;
-    text-decoration:none;
-    display:inline-flex;
-    align-items:center;
-    gap:4px;
-    padding-bottom:4px;
-    border-bottom:2px solid transparent;
-  }
-  .left a:hover,
-  .left a:active {
-    border-bottom:px solid 111; 
-  }
-  .logo {
-    font-family: Georgia, 'Times New Roman', serif;
-    font-size:34px;
-    font-weight:bold;
-    text-align:center;
-    flex:1;
-    text-decoration: none;
-    color:#111;
-  }
-.dropdown {
-  position: relative;
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color:#111;
+  background:#fff;
 }
-.submenu {
-  display: none;
-  position: absolute;
-  top: 100%;
-  left: 0;
-  min-width: 160px;
+
+.page {
+  max-width:1260px;
+  margin:0 auto;
+  padding:0 40px;
+}
+
+svg { vertical-align: middle; }
+
+/* ---------- шапка ---------- */
+.header {
+  position: sticky;
+  top: 0;
   background: #fff;
-  border: 1px solid #ddd;
-  list-style: none;
-  z-index: 10;
+  z-index: 20;
+}
+
+.top {
+  display:flex;
+  justify-content:flex-end;
+  gap:30px;
+  padding:15px 0 5px;
+  font-size:14px;
+  color:#111;
+}
+.top a { color:#111; text-decoration:none; }
+.top span {
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+}
+
+.nav {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:15px 0;
+}
+
+/* меню один в один как на странице "О нас" */
+.left {
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px 20px;
+  flex:0 0 35%;
+}
+.left a {
+  color:#111;
+  text-decoration:none;
+  font-weight:bold;
+  font-size:13px;
+  text-transform:uppercase;
+  white-space:nowrap;
+}
+.left a:hover,
+.left a.current {
+  border-bottom:2px solid #111;
+}
+
+.logo {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size:38px;
+  font-weight:bold;
+  text-align:center;
+  text-decoration:none;
+  color:#111;
+}
+
+.right {
+  flex:0 0 35%;
+  text-align:right;
+  font-size:18px;
+  color:#111;
+  white-space:nowrap;
+}
+
+/* выпадающее меню */
+.dropdown { position:relative; }
+.submenu {
+  display:none;
+  position:absolute;
+  top:100%;
+  left:0;
+  min-width:160px;
+  background:#fff;
+  border:1px solid #ddd;
+  list-style:none;
+  z-index:10;
 }
 .submenu li a {
-  display: block;
-  padding: 10px 14px;
-  border-bottom: none;
-  font-weight: normal;
+  display:block;
+  padding:10px 14px;
+  border-bottom:none;
+  font-weight:normal;
 }
-.submenu li a:hover {
-  background: #f2f2f2;
+.submenu li a:hover { background:#f2f2f2; }
+.dropdown:hover .submenu { display:block; }
+
+.line  { border:none; border-top:2px solid #111; }
+.line2 { border:none; border-top:1px solid #ccc; }
+
+/* ---------- вкладки и погода ---------- */
+.sub {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:14px 0;
+  font-size:13px;
 }
-.dropdown:hover .submenu {
-  display: block;
+.tabs { display:flex; gap:24px; }
+.t1 { font-weight:bold; border-bottom:2px solid #111; padding-bottom:14px; letter-spacing:0.5px; }
+.t2 { color:#999; letter-spacing:0.5px; }
+.weather {
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
 }
-  .right {
-    display:flex;
-    align-items:center;
-    justify-content:flex-end;
-    flex:1;
-    font-size:16px;
-    color:#333;
-  }
-  .right span {
-    display:inline-flex;
-    align-items:center;
-    gap:6px;
-  }
-  .weather {
-    display:inline-flex;
-    align-items:center;
-    gap:6px;
-  }
 
-  .line { border:none; border-top:2px solid #111; }
-  .line2 { border:none; border-top:1px solid #ccc; }
+/* ---------- карточки ---------- */
+.grid {
+  display:flex;
+  margin-top:18px;
+}
+.cell {
+  flex:1;
+  height:540px;
+  position:relative;
+  color:#fff;
+  overflow:hidden;
+}
+.r1 { background:#8a8a8a; }
+.r2 { background:#7a5a4a; }
+.r3 { background:#2f5f5a; }
 
-  .sub {
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    padding:14px 0;
-    font-size:13px;
-  }
-  .tabs { display:flex; gap:24px; }
-  .t1 { font-weight:bold; border-bottom:2px solid #111; padding-bottom:14px; letter-spacing:0.5px; }
-  .t2 { color:#999; letter-spacing:0.5px; }
+.photo {
+  position:absolute;
+  top:0; left:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+.shade {
+  position:absolute;
+  left:0; right:0; bottom:0;
+  height:160px;
+  background:linear-gradient(to top, rgba(0,0,0,0.75), rgba(0,0,0,0));
+}
+.info {
+  position:absolute;
+  left:20px; right:20px; bottom:18px;
+}
+.date { font-size:12px; margin-bottom:8px; }
+.tag { font-weight:bold; letter-spacing:0.5px; }
+.rule {
+  border:none;
+  border-top:1px solid rgba(255,255,255,0.4);
+  margin:10px 0;
+}
+.title {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size:22px;
+  font-weight:bold;
+  line-height:1.3;
+}
 
-  /* cards */
-  .grid {
-    display:flex;
-    margin-top:18px;
-  }
+.flash {
+  display:flex;
+  align-items:center;
+  padding:20px 0;
+  font-size:14px;
+}
+.fb {
+  display:inline-flex;
+  align-items:center;
+  background:#111;
+  color:#fff;
+  padding:8px 14px;
+  font-size:12px;
+  font-weight:bold;
+}
 
-  /* .cell — обёртка одной карточки: держит и фото, и текст поверх него */
-  .cell {
-    flex:1;
-    height:540px;
-    position:relative;
-    color:#fff;
-    overflow:hidden;
-  }
-  .r1 { background:#8a8a8a; }
-  .r2 { background:#7a5a4a; }
-  .r3 { background:#2f5f5a; }
+/* ================= АДАПТАЦИЯ ================= */
+max-width: 900px {
+  .page { padding:0 20px; }
+  .left { gap:18px; }
+  .logo { font-size:28px; }
+  .cell { height:420px; }
+  .title { font-size:18px; }
+}
 
-  /* .photo лежит внутри .cell абсолютно и заполняет её целиком */
-  .photo {
-    position:absolute;
-    top:0; left:0;
-    width:100%;
-    height:100%;
-    object-fit:cover;
-  }
+max-width: 700px {
+  .top { justify-content:center; flex-wrap:wrap; gap:16px; }
+  .nav { flex-direction:column; gap:14px; }
+  .logo { order:-1; font-size:30px; flex:none; }
+  .left { order:1; flex:none; flex-wrap:wrap; justify-content:center; gap:14px 20px; }
+  .right { order:2; flex:none; justify-content:center; gap:20px; }
+  .submenu { position:static; border:none; }
+  .sub { flex-direction:column; align-items:flex-start; gap:12px; }
+  .tabs { gap:18px; }
+  .t1 { padding-bottom:8px; }
+  .grid { flex-direction:column; gap:12px; }
+  .cell { flex:none; height:380px;
 
-  .shade {
-    position:absolute;
-    left:0; right:0; bottom:0;
-    height:160px;
-    background:linear-gradient(to top, rgba(0,0,0,0.75), rgba(0,0,0,0));
-  }
-  .info {
-    position:absolute;
-    left:20px; right:20px; bottom:18px;
-  }
-  .date { font-size:12px; margin-bottom:8px; }
-  .tag { font-weight:bold; letter-spacing:0.5px; }
-  .rule {
-    border:none;
-    border-top:1px solid rgba(255,255,255,0.4);
-    margin:10px 0;
-  }
-  .title {
-    font-family: Georgia, 'Times New Roman', serif;
-    font-size:22px;
-    font-weight:bold;
-    line-height:1.3;
-  }
 
-  .flash {
-    display:flex;
-    align-items:center;
-    padding:20px 0;
-    font-size:14px;
-  }
-  .fb {
-    display:inline-flex;
-    align-items:center;
-    background:#111;
-    color:#fff;
-    padding:8px 14px;
-    font-size:12px;
-    font-weight:bold;
-  }
+.title { font-size:20px; }
+  .flash { flex-wrap:wrap; gap:10px; }
+}
+
+max-width: 420px {
+  .page { padding:0 14px; }
+  .logo { font-size:26px; }
+  .left { font-size:12px; gap:10px 14px; }
+  .cell { height:320px; }
+  .info { left:14px; right:14px; }
+  .title { font-size:18px; }
+  .tabs { font-size:12px; }
+}}
