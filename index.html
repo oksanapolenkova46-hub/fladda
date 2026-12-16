@@ -7,34 +7,62 @@
     <link rel="stylesheet" href="4.css">
     <meta name="yandex-verification" content="41af9444be04a2aa" />
     <meta name="google-site-verification" content="8ooo8DfQf_aND6I0thoskPqdWbuqL9Zv-TLlF2WRfa0" />
+    <!-- Микроразметка (JSON-LD): организация и сайт -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://oksanapolenkova46-hub.github.io/fladda/#organization",
+          "name": "News Board",
+          "url": "https://oksanapolenkova46-hub.github.io/fladda/",
+          "description": "Неофициальный новостной канал, посвящённый певцу Gone.Fludd: новости, биография, концерты, мерч и музыка."
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://oksanapolenkova46-hub.github.io/fladda/#website",
+          "name": "News Board",
+          "url": "https://oksanapolenkova46-hub.github.io/fladda/",
+          "inLanguage": "ru",
+          "publisher": { "@id": "https://oksanapolenkova46-hub.github.io/fladda/#organization" }
+        }
+      ]
+    }
+    </script>
 </head>
 <body>
 <div class="page">
 
-  <header>
-    <div class="container">
-        <div class="top-bar">
-            <a href="register.php">Вход / Регистрация</a>
-            <span>Язык: RU</span>
-        </div>
+  <header class="header">
 
-        <div class="head-row">
-            <nav>
-                <ul class="menu">
-                    <li><a href="index.html">Главная</a></li>
-                    <li><a href="news.html">Новости</a></li>
-                    <li><a href="biography.html">Биография</a></li>
-                    <li><a href="concerts.html">Концерты</a></li>
-                    <li><a href="merch.html">Мерч</a></li>
-                    <li><a href="tracks.html">Треки / Альбомы</a></li>
-                    <li><a class="current" href="about.html">О нас</a></li>
-                </ul>
-            </nav>
-            <a class="logo" href="index.html">NEWS BOARD.</a>
-            <span class="more">☰ ЕЩЁ</span>
-        </div>
+    <!-- верхняя полоска -->
+    <div class="top">
+      <a href="#">Вход / Регистрация</a>
+      <span>Язык: RU</span>
     </div>
-</header>
+
+    <!-- меню -->
+    <div class="nav">
+      <div class="left">
+        <a class="current" href="index.html">ГЛАВНАЯ</a>
+        <a href="#">НОВОСТИ</a>
+        <a href="#">БИОГРАФИЯ</a>
+        <a href="#">КОНЦЕРТЫ</a>
+        <a href="#">МЕРЧ</a>
+        <a href="#">ТРЕКИ / АЛЬБОМЫ</a>
+        <a href="about.html">О НАС</a>
+      </div>
+
+      <a class="logo" href="index.html">NEWS BOARD.</a>
+
+      <div class="right">
+        <span>☰ ЕЩЁ</span>
+      </div>
+    </div>
+
+    <hr class="line">
+  </header>
 
   <!-- вкладки и погода -->
   <div class="sub">
@@ -53,7 +81,7 @@
     <section class="grid">
 
       <div class="cell r1">
-        <img class="photo" src="images/photo1.jpg" alt="Как делишки у моей малышки?">
+        <img class="photo" src="images/4.2.jpg" alt="Как делишки у моей малышки?">
         <div class="shade"></div>
         <div class="info">
           <div class="date">8 ОКТ 2026 <span class="tag">WORLD • TRAVEL •</span></div>
@@ -63,7 +91,7 @@
       </div>
 
       <div class="cell r2">
-        <img class="photo" src="images/photo2.jpg" alt="Флада, это правда что ты хочешь больше бабок?">
+        <img class="photo" src="images/4.4.jpg" alt="Флада, это правда что ты хочешь больше бабок?">
         <div class="shade"></div>
         <div class="info">
           <div class="date">8 ОКТ 2026 <span class="tag">WORLD • TRAVEL •</span></div>
@@ -73,12 +101,12 @@
       </div>
 
       <div class="cell r3">
-        <img class="photo" src="images/photo3.jpg" alt="Стал ли кем хотел быть? А кем был напомни">
+        <img class="photo" src="images/4.5.jpg" alt="Стал ли кем хотел быть? А кем был напомни">
         <div class="shade"></div>
         <div class="info">
           <div class="date">8 ОКТ 2026 <span class="tag">WORLD • TRAVEL •</span></div>
           <hr class="rule">
-          <div class="title">"Стал ли кем хотел быть? А кем был напомни"</div>
+          <div class="title">"Стал ли кем хотел быть?А кем был напомни"</div>
         </div>
       </div>
 
@@ -94,8 +122,3 @@
 </div>
 </body>
 </html>
-
-
-
-
-
