@@ -15,96 +15,64 @@ body {
 svg { vertical-align: middle; }
 
 /* ---------- шапка ---------- */
-.header {
-  position: sticky;
-  top: 0;
-  background: #fff;
-  z-index: 20;
-}
+.container {
+            width: 1180px;
+            max-width: 95%;
+            margin: 0 auto;
+        }
 
-.top {
-  display:flex;
-  justify-content:flex-end;
-  gap:30px;
-  padding:15px 0 5px;
-  font-size:14px;
-  color:#111;
-}
-.top a { color:#111; text-decoration:none; }
-.top span {
-  display:inline-flex;
-  align-items:center;
-  gap:6px;
-}
+        /* шапка */
+        .top-bar {
+            display: flex;
+            justify-content: flex-end;
+            gap: 30px;
+            padding: 15px 0 5px;
+            font-size: 14px;
+        }
 
-.nav {
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  padding:15px 0;
-}
+        .head-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+            border-bottom: 2px solid #111;
+        }
 
-/* меню один в один как на странице "О нас" */
-.left {
-  display:flex;
-  flex-wrap:wrap;
-  gap:6px 20px;
-  flex:0 0 35%;
-}
-.left a {
-  color:#111;
-  text-decoration:none;
-  font-weight:bold;
-  font-size:13px;
-  text-transform:uppercase;
-  white-space:nowrap;
-}
-.left a:hover,
-.left a.current {
-  border-bottom:2px solid #111;
-}
+        .head-row nav {
+            width: 35%;
+        }
 
-.logo {
-  font-family: Georgia, 'Times New Roman', serif;
-  font-size:38px;
-  font-weight:bold;
-  text-align:center;
-  text-decoration:none;
-  color:#111;
-}
+        .menu {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px 20px;
+        }
 
-.right {
-  flex:0 0 35%;
-  text-align:right;
-  font-size:18px;
-  color:#111;
-  white-space:nowrap;
-}
+        .menu a {
+            font-weight: bold;
+            font-size: 13px;
+            text-transform: uppercase;
+        }
 
-/* выпадающее меню */
-.dropdown { position:relative; }
-.submenu {
-  display:none;
-  position:absolute;
-  top:100%;
-  left:0;
-  min-width:160px;
-  background:#fff;
-  border:1px solid #ddd;
-  list-style:none;
-  z-index:10;
-}
-.submenu li a {
-  display:block;
-  padding:10px 14px;
-  border-bottom:none;
-  font-weight:normal;
-}
-.submenu li a:hover { background:#f2f2f2; }
-.dropdown:hover .submenu { display:block; }
+        .menu a:hover,
+        .menu a.current {
+            border-bottom: 2px solid #111;
+        }
 
-.line  { border:none; border-top:2px solid #111; }
-.line2 { border:none; border-top:1px solid #ccc; }
+        .logo {
+            font-family: Georgia, serif;
+            font-size: 38px;
+            font-weight: bold;
+        }
+
+        .more {
+            width: 35%;
+            text-align: right;
+            font-size: 18px;
+        }
 
 /* ---------- вкладки и погода ---------- */
 .sub {
