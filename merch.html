@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head prefix="og: https://ogp.me/ns#">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мерч — News Board</title>
+    <link rel="stylesheet" href="4.css">
+
+    <!-- Open Graph (ogp.me) -->
+    <meta property="og:title" content="Мерч — News Board">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://oksanapolenkova46-hub.github.io/fladda/merch.html">
+    <meta property="og:image" content="https://oksanapolenkova46-hub.github.io/fladda/images/merch-hoodie.svg">
+    <meta property="og:description" content="Худи, футболки и кепки News Board. Учебный пример каталога.">
+    <meta property="og:site_name" content="News Board">
+    <meta property="og:locale" content="ru_RU">
+
+    <!-- Микроразметка schema.org (JSON-LD): товары Product + Offer -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "CollectionPage",
+          "name": "Мерч News Board",
+          "url": "https://oksanapolenkova46-hub.github.io/fladda/merch.html",
+          "inLanguage": "ru"
+        },
+        {
+          "@type": "Product",
+          "name": "Худи News Board",
+          "description": "Чёрное худи с принтом, плотный футер. Пример товара для учебного проекта.",
+          "sku": "HOODIE-001",
+          "image": "https://oksanapolenkova46-hub.github.io/fladda/images/merch-hoodie.svg",
+          "brand": {
+            "@type": "Brand",
+            "name": "News Board"
+          },
+          "offers": {
+            "@type": "Offer",
+            "url": "https://oksanapolenkova46-hub.github.io/fladda/merch.html#hoodie",
+            "price": "5500",
+            "priceCurrency": "RUB",
+            "availability": "https://schema.org/InStock",
+            "itemCondition": "https://schema.org/NewCondition"
+          }
+        },
+        {
+          "@type": "Product",
+          "name": "Футболка News Board",
+          "description": "Красная хлопковая футболка свободного кроя. Пример товара для учебного проекта.",
+          "sku": "TSHIRT-001",
+          "image": "https://oksanapolenkova46-hub.github.io/fladda/images/merch-tshirt.svg",
+          "brand": {
+            "@type": "Brand",
+            "name": "News Board"
+          },
+          "offers": {
+            "@type": "Offer",
+            "url": "https://oksanapolenkova46-hub.github.io/fladda/merch.html#tshirt",
+            "price": "2500",
+            "priceCurrency": "RUB",
+            "availability": "https://schema.org/InStock",
+            "itemCondition": "https://schema.org/NewCondition"
+          }
+        },
+        {
+          "@type": "Product",
+          "name": "Кепка News Board",
+          "description": "Зелёная кепка с вышитым логотипом. Пример товара для учебного проекта.",
+          "sku": "CAP-001",
+          "image": "https://oksanapolenkova46-hub.github.io/fladda/images/merch-cap.svg",
+          "brand": {
+            "@type": "Brand",
+            "name": "News Board"
+          },
+          "offers": {
+            "@type": "Offer",
+            "url": "https://oksanapolenkova46-hub.github.io/fladda/merch.html#cap",
+            "price": "1800",
+            "priceCurrency": "RUB",
+            "availability": "https://schema.org/InStock",
+            "itemCondition": "https://schema.org/NewCondition"
+          }
+        }
+      ]
+    }
+    </script>
+
+    <style>
+        .merch-title {
+            font-family: Georgia, 'Times New Roman', serif;
+            font-size: 40px;
+            margin: 40px 0 10px;
+        }
+        .merch-note {
+            color: #555;
+            margin-bottom: 25px;
+            line-height: 1.5;
+        }
+        .products {
+            display: flex;
+            gap: 24px;
+            margin-bottom: 60px;
+        }
+        .product {
+            flex: 1;
+            border: 1px solid #ddd;
+            padding: 16px;
+        }
+        .product img {
+            width: 100%;
+            height: 340px;
+            object-fit: cover;
+            display: block;
+        }
+        .product h3 {
+            font-family: Georgia, 'Times New Roman', serif;
+            font-size: 22px;
+            margin: 14px 0 6px;
+        }
+        .pdesc {
+            font-size: 14px;
+            color: #555;
+            line-height: 1.5;
+            min-height: 63px;
+        }
+        .price {
+            font-size: 20px;
+            font-weight: bold;
+            margin: 12px 0;
+        }
+        .buy {
+            display: inline-block;
+            background: #111;
+            color: #fff;
+            padding: 10px 22px;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+            text-decoration: none;
+        }
+        .buy:hover { background: #555; }
+        .footer {
+            border-top: 2px solid #111;
+            text-align: center;
+            padding: 24px 0;
+            font-size: 13px;
+            color: #555;
+        }
+        max-width: 700px {
+            .products { flex-direction: column; }
+            .merch-title { font-size: 32px; }
+        }
+    </style>
+</head>
+<body>
+<div class="page">
+
+  <header class="header">
+
+    <div class="top">
+      <a href="#">Вход / Регистрация</a>
+      <span>Язык: RU</span>
+    </div>
+
+    <div class="nav">
+      <div class="left">
+        <a href="index.html">ГЛАВНАЯ</a>
+        <a href="#">НОВОСТИ</a>
+        <a href="#">БИОГРАФИЯ</a>
+        <a href="#">КОНЦЕРТЫ</a>
+        <a class="current" href="merch.html">МЕРЧ</a>
+        <a href="#">ТРЕКИ / АЛЬБОМЫ</a>
+        <a href="about.html">О НАС</a>
+      </div>
+
+      <a class="logo" href="index.html">NEWS BOARD.</a>
+
+      <div class="right">
+        <span>☰ ЕЩЁ</span>
+      </div>
+    </div>
+
+    <hr class="line">
+  </header>
+
+  <main>
+    <h1 class="merch-title">Мерч</h1>
+    <p class="merch-note">Каталог для примера: товары и цены вымышленные. Сайт неофициальный и не связан с самим артистом.</p>
+
+    <section class="products">
+
+      <div class="product" id="hoodie">
+        <img src="images/merch-hoodie.svg" alt="Худи News Board">
+        <h3>Худи News Board</h3>
+        <p class="pdesc">Чёрное худи с принтом, плотный футер. Пример товара для учебного проекта.</p>
+        <p class="price">5500 ₽</p>
+        <a class="buy" href="#">В КОРЗИНУ</a>
+      </div>
+
+      <div class="product" id="tshirt">
+        <img src="images/merch-tshirt.svg" alt="Футболка News Board">
+        <h3>Футболка News Board</h3>
+        <p class="pdesc">Красная хлопковая футболка свободного кроя. Пример товара для учебного проекта.</p>
+        <p class="price">2500 ₽</p>
+        <a class="buy" href="#">В КОРЗИНУ</a>
+      </div>
+
+      <div class="product" id="cap">
+        <img src="images/merch-cap.svg" alt="Кепка News Board">
+        <h3>Кепка News Board</h3>
+        <p class="pdesc">Зелёная кепка с вышитым логотипом. Пример товара для учебного проекта.</p>
+        <p class="price">1800 ₽</p>
+        <a class="buy" href="#">В КОРЗИНУ</a>
+      </div>
+
+    </section>
+  </main>
+
+  <footer class="footer">
+    NEWS BOARD. — неофициальный новостной канал Gone.Fludd
+  </footer>
+
+</div>
+</body>
+</html>
