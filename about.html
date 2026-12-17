@@ -150,13 +150,65 @@
             }
         }
     </style>
+    <!-- Микроразметка (JSON-LD): Organization + LocalBusiness -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://oksanapolenkova46-hub.github.io/fladda/#organization",
+          "name": "News Board",
+          "url": "https://oksanapolenkova46-hub.github.io/fladda/",
+          "description": "Неофициальный новостной канал, посвящённый певцу Gone.Fludd: новости, биография, концерты, мерч и музыка.",
+          "email": "news.board@example.com",
+          "telephone": "+74950000000"
+        },
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://oksanapolenkova46-hub.github.io/fladda/about.html#localbusiness",
+          "name": "News Board",
+          "url": "https://oksanapolenkova46-hub.github.io/fladda/about.html","parentOrganization": { "@id": "https://oksanapolenkova46-hub.github.io/fladda/#organization" },
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "ул. Примерная, д. 1",
+            "addressLocality": "Москва",
+            "postalCode": "101000",
+            "addressCountry": "RU"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 55.75583,
+            "longitude": 37.61778
+          },
+          "telephone": "+74950000000",
+          "priceRange": "бесплатно",
+          "openingHoursSpecification": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+              "opens": "10:00",
+              "closes": "19:00"
+            }
+          ]
+        },
+        {
+          "@type": "AboutPage",
+          "name": "О нас",
+          "url": "https://oksanapolenkova46-hub.github.io/fladda/about.html",
+          "inLanguage": "ru",
+          "about": { "@id": "https://oksanapolenkova46-hub.github.io/fladda/#organization" }
+        }
+      ]
+    }
+    </script>
 </head>
 <body>
 
 <header>
     <div class="container">
         <div class="top-bar">
-            <a href="register.php">Вход / Регистрация</a>
+            <a href="#">Вход / Регистрация</a>
             <span>Язык: RU</span>
         </div>
 
@@ -164,11 +216,11 @@
             <nav>
                 <ul class="menu">
                     <li><a href="index.html">Главная</a></li>
-                    <li><a href="news.html">Новости</a></li>
-                    <li><a href="biography.html">Биография</a></li>
-                    <li><a href="concerts.html">Концерты</a></li>
+                    <li><a href="#">Новости</a></li>
+                    <li><a href="#">Биография</a></li>
+                    <li><a href="#">Концерты</a></li>
                     <li><a href="merch.html">Мерч</a></li>
-                    <li><a href="tracks.html">Треки / Альбомы</a></li>
+                    <li><a href="#">Треки / Альбомы</a></li>
                     <li><a class="current" href="about.html">О нас</a></li>
                 </ul>
             </nav>
@@ -234,9 +286,17 @@
 
             <p>Мы только начинаем и многое планируем добавить: подписку на рассылку, комментарии под заметками, фотогалерею с концертов и раздел с текстами интервью. Порядок зависит от того, чего больше всего захотят посетители.</p>
 
-            <h2>Связаться с нами</h2>
+            <h2>Контакты редакции</h2>
 
-            <p>Нашли ошибку, хотите предложить тему или поделиться новостью? Напишите нам, мы читаем каждое письмо. Адрес редакции: <b>news.board@example.com</b>.</p>
+            <p>Нашли ошибку, хотите предложить тему или поделиться новостью? Напишите нам, мы читаем каждое письмо.</p>
+
+            <p><b>Адрес:</b> 101000, Москва, ул. Примерная, д. 1
+
+            <b>Телефон:</b> +7 (495) 000-00-00
+
+            <b>Почта:</b> news.board@example.com
+
+            <b>Часы работы:</b> понедельник – пятница, 10:00–19:00</p>
 
             <p>Спасибо, что заглянули на News Board. Надеемся, вам здесь понравится, и вы будете возвращаться за новыми заметками.</p>
 
