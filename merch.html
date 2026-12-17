@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head prefix="og: https://ogp.me/ns#">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мерч — News Board</title>
+    <meta name="description" content="Худи, футболки, кепки и аксессуары News Board: каталог и галерея из 15 фото. Учебный пример.">
+    <link rel="stylesheet" href="4.css">
+
+    <!-- Open Graph (ogp.me) -->
+    <meta property="og:title" content="Мерч — News Board">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://oksanapolenkova46-hub.github.io/fladda/merch.html">
+    <meta property="og:image" content="https://oksanapolenkova46-hub.github.io/fladda/images/merch/kollekciya-merch-news-board-banner-1080.jpg">
+    <meta property="og:image:alt" content="Баннер: коллекция мерча News Board">
+    <meta property="og:description" content="Худи, футболки и кепки News Board. Учебный пример каталога.">
+    <meta property="og:site_name" content="News Board">
+    <meta property="og:locale" content="ru_RU">
+
+    <!-- Микроразметка schema.org (JSON-LD): товары Product + Offer -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "CollectionPage",
+          "name": "Мерч News Board",
+          "url": "https://oksanapolenkova46-hub.github.io/fladda/merch.html",
+          "inLanguage": "ru"
+        },
+        {
+          "@type": "Product",
+          "name": "Худи News Board",
+          "description": "Чёрное худи с принтом, плотный футер. Пример товара для учебного проекта.",
+          "sku": "HOODIE-001",
+          "image": "https://oksanapolenkova46-hub.github.io/fladda/images/merch/hudi-chernoe-news-board-1080.jpg",
+          "brand": {
+            "@type": "Brand",
+            "name": "News Board"
+          },
+          "offers": {
+            "@type": "Offer",
+            "url": "https://oksanapolenkova46-hub.github.io/fladda/merch.html#hudi-chernoe-news-board",
+            "price": "5500",
+            "priceCurrency": "RUB",
+            "availability": "https://schema.org/InStock",
+            "itemCondition": "https://schema.org/NewCondition"
+          }
+        },
+        {
+          "@type": "Product",
+          "name": "Футболка News Board",
+          "description": "Красная хлопковая футболка свободного кроя. Пример товара для учебного проекта.",
+          "sku": "TSHIRT-001",
+          "image": "https://oksanapolenkova46-hub.github.io/fladda/images/merch/futbolka-krasnaya-news-board-1080.jpg",
+          "brand": {
+            "@type": "Brand",
+            "name": "News Board"
+          },
+          "offers": {
+            "@type": "Offer",
+            "url": "https://oksanapolenkova46-hub.github.io/fladda/merch.html#futbolka-krasnaya-news-board",
+            "price": "2500",
+            "priceCurrency": "RUB",
+            "availability": "https://schema.org/InStock",
+            "itemCondition": "https://schema.org/NewCondition"
+          }
+        },
+        {
+          "@type": "Product",
+          "name": "Кепка News Board",
+          "description": "Зелёная кепка с вышитым логотипом. Пример товара для учебного проекта.",
+          "sku": "CAP-001",
+          "image": "https://oksanapolenkova46-hub.github.io/fladda/images/merch/kepka-zelenaya-news-board-1080.jpg",
+          "brand": {
+            "@type": "Brand",
+            "name": "News Board"
+          },
+          "offers": {
+            "@type": "Offer",
+            "url": "https://oksanapolenkova46-hub.github.io/fladda/merch.html#kepka-zelenaya-news-board",
+            "price": "1800",
+            "priceCurrency": "RUB",
+            "availability": "https://schema.org/InStock",
+            "itemCondition": "https://schema.org/NewCondition"
+          }
+        }
+      ]
+    }
+    </script>
+
+    <style>
+        .banner { margin: 30px 0 0; }
+        .banner img { width: 100%; height: auto; display: block; }
+        .banner figcaption { font-size: 12px; color: #777; margin-top: 6px; }
+        .merch-title { font-family: Georgia, 'Times New Roman', serif; font-size: 40px; margin: 30px 0 10px; }
+        .merch-sub { font-family: Georgia, 'Times New Roman', serif; font-size: 28px; margin: 10px 0 18px; }
+        .merch-note { color: #555; margin-bottom: 25px; line-height: 1.5; }
+        .products { display: flex; gap: 24px; margin-bottom: 60px; }
+        .product { flex: 1; border: 1px solid #ddd; padding: 16px; }
+        .pimg img { width: 100%; height: auto; display: block; }
+        .product h3 { font-family: Georgia, 'Times New Roman', serif; font-size: 22px; margin: 14px 0 6px; }
+        .pdesc { font-size: 14px; color: #555; line-height: 1.5; min-height: 63px; }
+        .price { font-size: 20px; font-weight: bold; margin: 12px 0; }
+        .buy { display: inline-block; background: #111; color: #fff; padding: 10px 22px; font-size: 12px; font-weight: bold; letter-spacing: 0.5px; text-decoration: none; }
+        .buy:hover { background: #555; }
+
+        /* галерея */
+        .gallery { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-bottom: 60px; }
+        .gitem { margin: 0; }
+        .gitem a { display: block; overflow: hidden; }
+        .gitem img { width: 100%; height: auto; display: block; transition: transform .25s; }
+        .gitem a:hover img { transform: scale(1.06); }
+        .gitem figcaption { font-size: 13px; margin-top: 6px; text-align: center; }
+
+        /* lightbox */
+        .lb { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.9); display: none; flex-direction: column; align-items: center; justify-content: center; z-index: 100; }
+        .lb.open { display: flex; }
+        .lb img { max-width: 88vw; max-height: 74vh; }
+        .lb-cap { color: #fff; margin-top: 14px; max-width: 88vw; text-align: center; font-size: 15px; line-height: 1.4; }
+        .lb button { position: absolute; background: none; border: none; color: #fff; font-size: 44px; cursor: pointer; padding: 10px 18px; }
+        .lb-close { top: 10px; right: 14px; }
+        .lb-prev { left: 10px; top: 45%; }
+        .lb-next { right: 10px; top: 45%; }
+
+        .footer { border-top: 2px solid #111; text-align: center; padding: 24px 0; font-size: 13px; color: #555; }
+
+        @media (max-width: 900px) { .gallery { grid-template-columns: repeat(3, 1fr); } }
+        @media (max-width: 700px) {
+            .products { flex-direction: column; }
+            .merch-title { font-size: 32px; }
+            .gallery { grid-template-columns: repeat(2, 1fr); }
+        }
+    </style>
+</head>
+<body>
+<div class="page">
+
+  <header class="header">
+    <div class="top">
+      <a href="#">Вход / Регистрация</a>
+      <span>Язык: RU</span>
+    </div>
+    <div class="nav">
+      <div class="left">
+        <a href="index.html">ГЛАВНАЯ</a>
+        <a href="#">НОВОСТИ</a>
+        <a href="#">БИОГРАФИЯ</a>
+        <a href="#">КОНЦЕРТЫ</a>
+        <a class="current" href="merch.html">МЕРЧ</a>
+        <a href="#">ТРЕКИ / АЛЬБОМЫ</a>
+        <a href="about.html">О НАС</a>
+      </div>
+      <a class="logo" href="index.html">NEWS BOARD.</a>
+      <div class="right"><span>☰ ЕЩЁ</span></div>
+    </div>
+    <hr class="line">
+  </header>
+
+  <main>
+    <figure class="banner" itemscope itemtype="https://schema.org/ImageObject">
+      <img src="images/merch/kollekciya-merch-news-board-banner-1080.jpg"
+           srcset="images/merch/kollekciya-merch-news-board-banner-480.jpg 480w, images/merch/kollekciya-merch-news-board-banner-540.jpg 540w, images/merch/kollekciya-merch-news-board-banner-720.jpg 720w, images/merch/kollekciya-merch-news-board-banner-1080.jpg 1080w"
+           sizes="(max-width: 1180px) 100vw, 1180px"
+           width="1080" height="360"
+           alt="Баннер: коллекция мерча News Board" title="Худи, футболки, кепки и аксессуары: учебный пример коллекции"
+           itemprop="contentUrl" fetchpriority="high">
+      <meta itemprop="name" content="Баннер: коллекция мерча News Board">
+      <meta itemprop="description" content="Худи, футболки, кепки и аксессуары: учебный пример коллекции">
+      <meta itemprop="encodingFormat" content="image/jpeg">
+      <figcaption itemprop="caption">Коллекция мерча News Board</figcaption>
+    </figure>
+
+    <h1 class="merch-title">Мерч</h1>
+    <p class="merch-note">Каталог для примера: товары и цены вымышленные. Сайт неофициальный и не связан с самим артистом.</p>
+
+    <section class="products">
+
+      <div class="product" id="hudi-chernoe-news-board">
+        <figure class="pimg" itemscope itemtype="https://schema.org/ImageObject">
+          <img src="images/merch/hudi-chernoe-news-board-720.jpg"
+               srcset="images/merch/hudi-chernoe-news-board-480.jpg 480w, images/merch/hudi-chernoe-news-board-540.jpg 540w, images/merch/hudi-chernoe-news-board-720.jpg 720w, images/merch/hudi-chernoe-news-board-1080.jpg 1080w"
+               sizes="(max-width: 700px) 100vw, 380px"
+               width="720" height="900"
+               alt="Чёрное худи News Board, вид спереди" title="Худи из плотного футера с вышитым логотипом"
+               loading="lazy" itemprop="contentUrl">
+          <meta itemprop="name" content="Чёрное худи News Board, вид спереди">
+          <meta itemprop="description" content="Худи из плотного футера с вышитым логотипом">
+          <meta itemprop="encodingFormat" content="image/jpeg">
+        </figure>
+        <h3>Худи News Board</h3>
+        <p class="pdesc">Чёрное худи с принтом, плотный футер. Пример товара для учебного проекта.</p>
+        <p class="price">5500 ₽</p>
+        <a class="buy" href="#">В КОРЗИНУ</a>
+      </div>
+
+      <div class="product" id="futbolka-krasnaya-news-board">
+        <figure class="pimg" itemscope itemtype="https://schema.org/ImageObject">
+          <img src="images/merch/futbolka-krasnaya-news-board-720.jpg"
+               srcset="images/merch/futbolka-krasnaya-news-board-480.jpg 480w, images/merch/futbolka-krasnaya-news-board-540.jpg 540w, images/merch/futbolka-krasnaya-news-board-720.jpg 720w, images/merch/futbolka-krasnaya-news-board-1080.jpg 1080w"
+               sizes="(max-width: 700px) 100vw, 380px"
+               width="720" height="900"
+               alt="Красная футболка News Board на белом фоне" title="Хлопковая футболка свободного кроя, принт на груди"
+               loading="lazy" itemprop="contentUrl">
+          <meta itemprop="name" content="Красная футболка News Board на белом фоне">
+          <meta itemprop="description" content="Хлопковая футболка свободного кроя, принт на груди">
+          <meta itemprop="encodingFormat" content="image/jpeg">
+        </figure>
+        <h3>Футболка News Board</h3>
+        <p class="pdesc">Красная хлопковая футболка свободного кроя. Пример товара для учебного проекта.</p>
+        <p class="price">2500 ₽</p>
+        <a class="buy" href="#">В КОРЗИНУ</a>
+      </div>
+
+      <div class="product" id="kepka-zelenaya-news-board">
+        <figure class="pimg" itemscope itemtype="https://schema.org/ImageObject">
+          <img src="images/merch/kepka-zelenaya-news-board-720.jpg"
+               srcset="images/merch/kepka-zelenaya-news-board-480.jpg 480w, images/merch/kepka-zelenaya-news-board-540.jpg 540w, images/merch/kepka-zelenaya-news-board-720.jpg 720w, images/merch/kepka-zelenaya-news-board-1080.jpg 1080w"
+               sizes="(max-width: 700px) 100vw, 380px"
+               width="720" height="900"
+               alt="Зелёная кепка News Board с логотипом" title="Кепка с регулируемым ремешком и вышивкой"
+               loading="lazy" itemprop="contentUrl">
+          <meta itemprop="name" content="Зелёная кепка News Board с логотипом">
+          <meta itemprop="description" content="Кепка с регулируемым ремешком и вышивкой">
+          <meta itemprop="encodingFormat" content="image/jpeg">
+        </figure>
+        <h3>Кепка News Board</h3>
+        <p class="pdesc">Зелёная кепка с вышитым логотипом. Пример товара для учебного проекта.</p>
+        <p class="price">1800 ₽</p>
+        <a class="buy" href="#">В КОРЗИНУ</a>
+      </div>
+
+    </section>
+
+    <h2 class="merch-sub">Галерея</h2>
+    <p class="merch-note">Нажмите на миниатюру, чтобы открыть фото крупно. Листать можно стрелками на клавиатуре.</p>
+
+    <section class="gallery">
+      <figure class="gitem" itemscope itemtype="https://schema.org/ImageObject">
+        <a href="images/gallery/hudi-chernoe-s-logotipom.jpg" data-lightbox="merch" title="Плотный футер, капюшон на шнурках, размеры S–XL (пример)">
+          <img src="images/gallery/mini-hudi-chernoe-s-logotipom.jpg" width="400" height="300" alt="Чёрное худи с белым логотипом News Board" loading="lazy" itemprop="thumbnailUrl">
+        </a>
+        <link itemprop="contentUrl" href="https://oksanapolenkova46-hub.github.io/fladda/images/gallery/hudi-chernoe-s-logotipom.jpg">
+        <meta itemprop="name" content="Чёрное худи с белым логотипом News Board">
+        <meta itemprop="description" content="Плотный футер, капюшон на шнурках, размеры S–XL (пример)">
+        <meta itemprop="encodingFormat" content="image/jpeg">
+        <figcaption itemprop="caption">Чёрное худи</figcaption>
+      </figure>
+      <figure class="gitem" itemscope itemtype="https://schema.org/ImageObject">
+        <a href="images/gallery/hudi-seroe-oversize.jpg" data-lightbox="merch" title="Мягкий футер с начёсом, посадка оверсайз, унисекс (пример)">
+          <img src="images/gallery/mini-hudi-seroe-oversize.jpg" width="400" height="300" alt="Серое худи свободного кроя" loading="lazy" itemprop="thumbnailUrl">
+        </a>
+        <link itemprop="contentUrl" href="https://oksanapolenkova46-hub.github.io/fladda/images/gallery/hudi-seroe-oversize.jpg">
+        <meta itemprop="name" content="Серое худи свободного кроя">
+        <meta itemprop="description" content="Мягкий футер с начёсом, посадка оверсайз, унисекс (пример)">
+        <meta itemprop="encodingFormat" content="image/jpeg">
+        <figcaption itemprop="caption">Серое худи</figcaption>
+      </figure>
+      <figure class="gitem" itemscope itemtype="https://schema.org/ImageObject">
+        <a href="images/gallery/futbolka-krasnaya-s-printom.jpg" data-lightbox="merch" title="Хлопок 100%, принт на груди, шесть размеров (пример)">
+          <img src="images/gallery/mini-futbolka-krasnaya-s-printom.jpg" width="400" height="300" alt="Красная футболка с принтом News Board" loading="lazy" itemprop="thumbnailUrl">
+        </a>
+        <link itemprop="contentUrl" href="https://oksanapolenkova46-hub.github.io/fladda/images/gallery/futbolka-krasnaya-s-printom.jpg">
+        <meta itemprop="name" content="Красная футболка с принтом News Board">
+        <meta itemprop="description" content="Хлопок 100%, принт на груди, шесть размеров (пример)">
+        <meta itemprop="encodingFormat" content="image/jpeg">
+        <figcaption itemprop="caption">Красная футболка</figcaption>
+      </figure>
+      <figure class="gitem" itemscope itemtype="https://schema.org/ImageObject">
+        <a href="images/gallery/futbolka-belaya-bazovaya.jpg" data-lightbox="merch" title="Классический крой, подходит под любую одежду (пример)">
+          <img src="images/gallery/mini-futbolka-belaya-bazovaya.jpg" width="400" height="300" alt="Белая базовая футболка с маленьким логотипом" loading="lazy" itemprop="thumbnailUrl">
+        </a>
+        <link itemprop="contentUrl" href="https://oksanapolenkova46-hub.github.io/fladda/images/gallery/futbolka-belaya-bazovaya.jpg">
+        <meta itemprop="name" content="Белая базовая футболка с маленьким логотипом">
+        <meta itemprop="description" content="Классический крой, подходит под любую одежду (пример)">
+        <meta itemprop="encodingFormat" content="image/jpeg">
+        <figcaption itemprop="caption">Белая футболка</figcaption>
+      </figure>
+      <figure class="gitem" itemscope itemtype="https://schema.org/ImageObject">
+        <a href="images/gallery/futbolka-chernaya-oversize.jpg" data-lightbox="merch" title="Удлинённая модель с заниженной линией плеча (пример)">
+          <img src="images/gallery/mini-futbolka-chernaya-oversize.jpg" width="400" height="300" alt="Чёрная футболка оверсайз" loading="lazy" itemprop="thumbnailUrl">
+        </a>
+        <link itemprop="contentUrl" href="https://oksanapolenkova46-hub.github.io/fladda/images/gallery/futbolka-chernaya-oversize.jpg">
+        <meta itemprop="name" content="Чёрная футболка оверсайз">
+        <meta itemprop="description" content="Удлинённая модель с заниженной линией плеча (пример)">
+        <meta itemprop="encodingFormat" content="image/jpeg">
+        <figcaption itemprop="caption">Чёрная футболка</figcaption>
+      </figure>
+      <figure class="gitem" itemscope itemtype="https://schema.org/ImageObject">
+        <a href="images/gallery/kepka-zelenaya-s-vyshivkoy.jpg" data-lightbox="merch" title="Вышивка на передней панели, регулируемый ремешок (пример)">
+          <img src="images/gallery/mini-kepka-zelenaya-s-vyshivkoy.jpg" width="400" height="300" alt="Зелёная кепка с вышитым логотипом" loading="lazy" itemprop="thumbnailUrl">
+        </a>
+        <link itemprop="contentUrl" href="https://oksanapolenkova46-hub.github.io/fladda/images/gallery/kepka-zelenaya-s-vyshivkoy.jpg">
+        <meta itemprop="name" content="Зелёная кепка с вышитым логотипом">
+        <meta itemprop="description" content="Вышивка на передней панели, регулируемый ремешок (пример)">
+        <meta itemprop="encodingFormat" content="image/jpeg">
+        <figcaption itemprop="caption">Зелёная кепка</figcaption>
+      </figure>
+      <figure class="gitem" itemscope itemtype="https://schema.org/ImageObject">
+        <a href="images/gallery/kepka-chernaya-snepbek.jpg" data-lightbox="merch" title="Прямой жёсткий козырёк, застёжка сзади (пример)">
+          <img src="images/gallery/mini-kepka-chernaya-snepbek.jpg" width="400" height="300" alt="Чёрная кепка-снепбэк" loading="lazy" itemprop="thumbnailUrl">
+        </a>
+        <link itemprop="contentUrl" href="https://oksanapolenkova46-hub.github.io/fladda/images/gallery/kepka-chernaya-snepbek.jpg">
+        <meta itemprop="name" content="Чёрная кепка-снепбэк">
+        <meta itemprop="description" content="Прямой жёсткий козырёк, застёжка сзади (пример)">
+        <meta itemprop="encodingFormat" content="image/jpeg">
+        <figcaption itemprop="caption">Чёрная кепка</figcaption>
+      </figure>
+      <figure class="gitem" itemscope itemtype="https://schema.org/ImageObject">
+        <a href="images/gallery/svitshot-biryuzovyj.jpg" data-lightbox="merch" title="Тёплый трикотаж, манжеты на резинке (пример)">
+          <img src="images/gallery/mini-svitshot-biryuzovyj.jpg" width="400" height="300" alt="Бирюзовый свитшот без капюшона" loading="lazy" itemprop="thumbnailUrl">
+        </a>
+        <link itemprop="contentUrl" href="https://oksanapolenkova46-hub.github.io/fladda/images/gallery/svitshot-biryuzovyj.jpg">
+        <meta itemprop="name" content="Бирюзовый свитшот без капюшона">
+        <meta itemprop="description" content="Тёплый трикотаж, манжеты на резинке (пример)">
+        <meta itemprop="encodingFormat" content="image/jpeg">
+        <figcaption itemprop="caption">Бирюзовый свитшот</figcaption>
+      </figure>
+      <figure class="gitem" itemscope itemtype="https://schema.org/ImageObject">
+        <a href="images/gallery/shoper-s-logotipom.jpg" data-lightbox="merch" title="Плотный хлопок, длинные ручки, вмещает формат А4 (пример)">
+          <img src="images/gallery/mini-shoper-s-logotipom.jpg" width="400" height="300" alt="Тканевая сумка-шопер с логотипом" loading="lazy" itemprop="thumbnailUrl">
+        </a>
+        <link itemprop="contentUrl" href="https://oksanapolenkova46-hub.github.io/fladda/images/gallery/shoper-s-logotipom.jpg">
+        <meta itemprop="name" content="Тканевая сумка-шопер с логотипом">
+        <meta itemprop="description" content="Плотный хлопок, длинные ручки, вмещает формат А4 (пример)">
+        <meta itemprop="encodingFormat" content="image/jpeg">
+        <figcaption itemprop="caption">Сумка-шопер</figcaption>
+      </figure>
+      <figure class="gitem" itemscope itemtype="https://schema.org/ImageObject">
+        <a href="images/gallery/ryukzak-chernyj-gorodskoj.jpg" data-lightbox="merch" title="Отделение для ноутбука 15 дюймов, водоотталкивающая ткань (пример)">
+          <img src="images/gallery/mini-ryukzak-chernyj-gorodskoj.jpg" width="400" height="300" alt="Чёрный городской рюкзак" loading="lazy" itemprop="thumbnailUrl">
+        </a>
+        <link itemprop="contentUrl" href="https://oksanapolenkova46-hub.github.io/fladda/images/gallery/ryukzak-chernyj-gorodskoj.jpg">
+        <meta itemprop="name" content="Чёрный городской рюкзак">
+        <meta itemprop="description" content="Отделение для ноутбука 15 дюймов, водоотталкивающая ткань (пример)">
+        <meta itemprop="encodingFormat" content="image/jpeg">
+        <figcaption itemprop="caption">Чёрный рюкзак</figcaption>
+      </figure>
+      <figure class="gitem" itemscope itemtype="https://schema.org/ImageObject">
+        <a href="images/gallery/plakat-a2-news-board.jpg" data-lightbox="merch" title="Матовая бумага 200 г/м², размер 42 × 59,4 см (пример)">
+          <img src="images/gallery/mini-plakat-a2-news-board.jpg" width="400" height="300" alt="Постер формата А2 с логотипом News Board" loading="lazy" itemprop="thumbnailUrl">
+        </a>
+        <link itemprop="contentUrl" href="https://oksanapolenkova46-hub.github.io/fladda/images/gallery/plakat-a2-news-board.jpg">
+        <meta itemprop="name" content="Постер формата А2 с логотипом News Board">
+        <meta itemprop="description" content="Матовая бумага 200 г/м², размер 42 × 59,4 см (пример)">
+        <meta itemprop="encodingFormat" content="image/jpeg">
+        <figcaption itemprop="caption">Постер А2</figcaption>
+      </figure>
+      <figure class="gitem" itemscope itemtype="https://schema.org/ImageObject">
+        <a href="images/gallery/kruzhka-belaya-s-logotipom.jpg" data-lightbox="merch" title="Керамика, объём 330 мл, можно мыть в посудомойке (пример)">
+          <img src="images/gallery/mini-kruzhka-belaya-s-logotipom.jpg" width="400" height="300" alt="Белая кружка с логотипом News Board" loading="lazy" itemprop="thumbnailUrl">
+        </a>
+        <link itemprop="contentUrl" href="https://oksanapolenkova46-hub.github.io/fladda/images/gallery/kruzhka-belaya-s-logotipom.jpg">
+        <meta itemprop="name" content="Белая кружка с логотипом News Board">
+        <meta itemprop="description" content="Керамика, объём 330 мл, можно мыть в посудомойке (пример)">
+        <meta itemprop="encodingFormat" content="image/jpeg">
+        <figcaption itemprop="caption">Белая кружка</figcaption>
+      </figure>
+      <figure class="gitem" itemscope itemtype="https://schema.org/ImageObject">
+        <a href="images/gallery/nabor-stikerov-news-board.jpg" data-lightbox="merch" title="Десять виниловых наклеек, влагостойкие (пример)">
+          <img src="images/gallery/mini-nabor-stikerov-news-board.jpg" width="400" height="300" alt="Набор наклеек News Board" loading="lazy" itemprop="thumbnailUrl">
+        </a>
+        <link itemprop="contentUrl" href="https://oksanapolenkova46-hub.github.io/fladda/images/gallery/nabor-stikerov-news-board.jpg">
+        <meta itemprop="name" content="Набор наклеек News Board">
+        <meta itemprop="description" content="Десять виниловых наклеек, влагостойкие (пример)">
+        <meta itemprop="encodingFormat" content="image/jpeg">
+        <figcaption itemprop="caption">Набор наклеек</figcaption>
+      </figure>
+      <figure class="gitem" itemscope itemtype="https://schema.org/ImageObject">
+        <a href="images/gallery/braslet-silikonovyj-krasnyj.jpg" data-lightbox="merch" title="Мягкий силикон, один размер, надпись выдавлена (пример)">
+          <img src="images/gallery/mini-braslet-silikonovyj-krasnyj.jpg" width="400" height="300" alt="Красный силиконовый браслет" loading="lazy" itemprop="thumbnailUrl">
+        </a>
+        <link itemprop="contentUrl" href="https://oksanapolenkova46-hub.github.io/fladda/images/gallery/braslet-silikonovyj-krasnyj.jpg">
+        <meta itemprop="name" content="Красный силиконовый браслет">
+        <meta itemprop="description" content="Мягкий силикон, один размер, надпись выдавлена (пример)">
+        <meta itemprop="encodingFormat" content="image/jpeg">
+        <figcaption itemprop="caption">Красный браслет</figcaption>
+      </figure>
+      <figure class="gitem" itemscope itemtype="https://schema.org/ImageObject">
+        <a href="images/gallery/noski-polosatye-news-board.jpg" data-lightbox="merch" title="Хлопок с эластаном, размеры 38–45 (пример)">
+          <img src="images/gallery/mini-noski-polosatye-news-board.jpg" width="400" height="300" alt="Полосатые носки с логотипом" loading="lazy" itemprop="thumbnailUrl">
+        </a>
+        <link itemprop="contentUrl" href="https://oksanapolenkova46-hub.github.io/fladda/images/gallery/noski-polosatye-news-board.jpg">
+        <meta itemprop="name" content="Полосатые носки с логотипом">
+        <meta itemprop="description" content="Хлопок с эластаном, размеры 38–45 (пример)">
+        <meta itemprop="encodingFormat" content="image/jpeg">
+        <figcaption itemprop="caption">Полосатые носки</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer class="footer">
+    NEWS BOARD. — неофициальный новостной канал Gone.Fludd
+  </footer>
+
+</div>
+
+<!-- окно просмотра (lightbox) -->
+<div class="lb" id="lb">
+  <button class="lb-close" id="lb-close" aria-label="Закрыть">&times;</button>
+  <button class="lb-prev" id="lb-prev" aria-label="Назад">&#8249;</button>
+  <img id="lb-img" src="" alt="">
+  <p class="lb-cap" id="lb-cap"></p>
+  <button class="lb-next" id="lb-next" aria-label="Вперёд">&#8250;</button>
+</div>
+
+<script>
+(function () {
+    var links = document.querySelectorAll('a[data-lightbox]');
+    var box = document.getElementById('lb');
+    var big = document.getElementById('lb-img');
+    var cap = document.getElementById('lb-cap');
+    var current = 0;
+
+    function show(i) {
+        if (i < 0) { i = links.length - 1; }
+        if (i >= links.length) { i = 0; }
+        current = i;
+        big.src = links[i].getAttribute('href');
+        big.alt = links[i].querySelector('img').alt;
+        cap.textContent = links[i].getAttribute('title');
+        box.classList.add('open');
+    }
+    function hide() { box.classList.remove('open'); big.src = ''; }
+
+    for (var i = 0; i < links.length; i++) {
+        (function (n) {
+            links[n].addEventListener('click', function (e) { e.preventDefault(); show(n); });
+        })(i);
+    }
+    document.getElementById('lb-close').onclick = hide;
+    document.getElementById('lb-prev').onclick = function () { show(current - 1); };
+    document.getElementById('lb-next').onclick = function () { show(current + 1); };
+    box.addEventListener('click', function (e) { if (e.target === box) { hide(); } });
+    document.addEventListener('keydown', function (e) {
+        if (!box.classList.contains('open')) { return; }
+        if (e.key === 'Escape') { hide(); }
+        if (e.key === 'ArrowLeft') { show(current - 1); }
+        if (e.key === 'ArrowRight') { show(current + 1); }
+    });
+})();
+</script>
+</body>
+</html>

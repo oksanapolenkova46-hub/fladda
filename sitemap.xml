@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--Generated with https://sitemap-xml.ru-->
-<urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/siteindex.xsd">
-  <url>
-    <loc>https://oksanapolenkova46-hub.github.io/</loc>
-    <priority>1.0</priority>
-  </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://oksanapolenkova46-hub.github.io/fladda/</loc></url>
+  <url><loc>https://oksanapolenkova46-hub.github.io/fladda/about.html</loc></url>
+  <url><loc>https://oksanapolenkova46-hub.github.io/fladda/merch.html</loc></url>
 </urlset>
