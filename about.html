@@ -132,7 +132,7 @@
         }
 
         /* телефоны */
-        max-width: 800px {
+        (max-width: 800px) {
             .head-row {
                 flex-direction: column;
                 gap: 15px;
@@ -152,56 +152,75 @@
     </style>
     <!-- Микроразметка (JSON-LD): Organization + LocalBusiness -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "Organization",
-          "@id": "https://oksanapolenkova46-hub.github.io/fladda/#organization",
-          "name": "News Board",
-          "url": "https://oksanapolenkova46-hub.github.io/fladda/",
-          "description": "Неофициальный новостной канал, посвящённый певцу Gone.Fludd: новости, биография, концерты, мерч и музыка.",
-          "email": "news.board@example.com",
-          "telephone": "+74950000000"
-        },
-        {
-          "@type": "LocalBusiness",
-          "@id": "https://oksanapolenkova46-hub.github.io/fladda/about.html#localbusiness",
-          "name": "News Board",
-          "url": "https://oksanapolenkova46-hub.github.io/fladda/about.html","parentOrganization": { "@id": "https://oksanapolenkova46-hub.github.io/fladda/#organization" },
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "ул. Примерная, д. 1",
-            "addressLocality": "Москва",
-            "postalCode": "101000",
-            "addressCountry": "RU"
-          },
-          "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": 55.75583,
-            "longitude": 37.61778
-          },
-          "telephone": "+74950000000",
-          "priceRange": "бесплатно",
-          "openingHoursSpecification": [
-            {
-              "@type": "OpeningHoursSpecification",
-              "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-              "opens": "10:00",
-              "closes": "19:00"
-            }
-          ]
-        },
-        {
-          "@type": "AboutPage",
-          "name": "О нас",
-          "url": "https://oksanapolenkova46-hub.github.io/fladda/about.html",
-          "inLanguage": "ru",
-          "about": { "@id": "https://oksanapolenkova46-hub.github.io/fladda/#organization" }
+      "@type": "Organization",
+      "@id": "https://oksanapolenkova46-hub.github.io/fladda/#organization",
+      "name": "News Board",
+      "url": "https://oksanapolenkova46-hub.github.io/fladda/",
+      "logo": "https://oksanapolenkova46-hub.github.io/fladda/img/logo.png",
+      "image": "https://oksanapolenkova46-hub.github.io/fladda/img/office.jpg",
+      "description": "Неофициальный новостной канал, посвящённый певцу Gone.Fludd: новости, биография, концерты, мерч и музыка.",
+      "email": "news.board@example.com",
+      "telephone": "+74950000000",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "ул. Примерная, д. 1",
+        "addressLocality": "Москва",
+        "addressRegion": "Москва",
+        "postalCode": "101000",
+        "addressCountry": "RU"
+      },
+      "location": {
+        "@type": "Place",
+        "name": "Офис редакции News Board",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "ул. Примерная, д. 1",
+          "addressLocality": "Москва",
+          "addressRegion": "Москва",
+          "postalCode": "101000",
+          "addressCountry": "RU"
         }
-      ]
+      },
+      "department": {
+        "@type": "Organization",
+        "name": "Редакция News Board",
+        "email": "news.board@example.com",
+        "telephone": "+74950000000"
+      }
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://oksanapolenkova46-hub.github.io/fladda/about.html#localbusiness",
+      "name": "News Board",
+      "url": "https://oksanapolenkova46-hub.github.io/fladda/about.html",
+      "image": "https://oksanapolenkova46-hub.github.io/fladda/img/office.jpg",
+      "logo": "https://oksanapolenkova46-hub.github.io/fladda/img/logo.png",
+      "telephone": "+74950000000",
+      "email": "news.board@example.com",
+      "description": "Новостная редакция: новости, концерты, афиша и музыка исполнителя Gone.Fludd.",
+      "knowsAbout": ["новости музыки", "концерты", "афиша", "биография артиста"],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "ул. Примерная, д. 1",
+        "addressLocality": "Москва",
+        "addressRegion": "Москва",
+        "postalCode": "101000",
+        "addressCountry": "RU"
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "10:00",
+        "closes": "19:00"
+      }
     }
-    </script>
+  ]
+}
+</script>
 </head>
 <body>
 
