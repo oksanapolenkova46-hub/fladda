@@ -164,23 +164,39 @@ svg { vertical-align: middle; }
   font-weight:bold;
 }
 /* подвал */
-        .footer {
-            background: #111;
-            color: #ccc;
-            text-align: center;
-            padding: 30px 0;
-            font-size: 14px;
-        }
-.hatulka,
-.hatulka:visited,
-.hatulka:hover{
-  color: inherit;
-  text-decoratiot: none;
-  cursor:text;
+.footer {
+  background: #111;
+  color: #ccc;
+  text-align: center;
+  padding: 30px 0;
+  font-size: 14px;
+  line-height: 1.6;
 }
+.footer .container {
+  width: 1180px;
+  max-width: 95%;
+  margin: 0 auto;
+}
+.footer p { margin: 0 0 8px; }
+.footer p:last-child { margin-bottom: 0; }
+/* «хатулька» выглядит как обычный текст */
+.footer .hatulka,
+.footer .hatulka:visited,
+.footer .hatulka:hover {
+  color: inherit;
+  text-decoration: none;
+  cursor: text;
+}
+/* обычная заметная ссылка */
+.footer .footer-link,
+.footer .footer-link:visited {
+  color: #fff;
+  text-decoration: underline;
+}
+.footer .footer-link:hover { color: #d4157a; }
 
 /* ================= АДАПТАЦИЯ ================= */
-max-width: 900px {
+@media (max-width: 900px) {
   .page { padding:0 20px; }
   .left { gap:18px; }
   .logo { font-size:28px; }
@@ -188,7 +204,7 @@ max-width: 900px {
   .title { font-size:18px; }
 }
 
-max-width: 700px {
+@media (max-width: 700px) {
   .top { justify-content:center; flex-wrap:wrap; gap:16px; }
   .nav { flex-direction:column; gap:14px; }
   .logo { order:-1; font-size:30px; flex:none; }
@@ -203,7 +219,7 @@ max-width: 700px {
   .flash { flex-wrap:wrap; gap:10px; }
 }
 
-max-width: 420px {
+@media (max-width: 420px) {
   .page { padding:0 14px; }
   .logo { font-size:26px; }
   .left { font-size:12px; gap:10px 14px; }

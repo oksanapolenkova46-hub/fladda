@@ -125,23 +125,9 @@
         .lb-close { top: 10px; right: 14px; }
         .lb-prev { left: 10px; top: 45%; }
         .lb-next { right: 10px; top: 45%; }
-        .footer {
-            background: #111;
-            color: #ccc;
-            text-align: center;
-            padding: 30px 0;
-            font-size: 14px;
-        }
-.hatulka,
-.hatulka:visited,
-.hatulka:hover{
-  color: inherit;
-  text-decoratiot: none;
-  cursor:text;
-}
 
-        max-width: 900px { .gallery { grid-template-columns: repeat(3, 1fr); } }
-        max-width: 700px {
+        @media (max-width: 900px) { .gallery { grid-template-columns: repeat(3, 1fr); } }
+        @media (max-width: 700px) {
             .products { flex-direction: column; }
             .merch-title { font-size: 32px; }
             .gallery { grid-template-columns: repeat(2, 1fr); }
@@ -247,10 +233,8 @@
 
     </section>
 
-    <h2 class="merch-sub">Галерея</h2>ImageObject - Schema.org Type schema.org
-
-
-<p class="merch-note">Нажмите на миниатюру, чтобы открыть фото крупно. Листать можно стрелками на клавиатуре.</p>
+    <h2 class="merch-sub">Галерея</h2>
+    <p class="merch-note">Нажмите на миниатюру, чтобы открыть фото крупно. Листать можно стрелками на клавиатуре.</p>
 
     <section class="gallery">
       <figure class="gitem" itemscope itemtype="https://schema.org/ImageObject">
@@ -297,54 +281,7 @@
         <a href="images/gallery/futbolka-chernaya-oversize.jpg" data-lightbox="merch" title="Удлинённая модель с заниженной линией плеча (пример)">
           <img src="images/gallery/mini-futbolka-chernaya-oversize.jpg" width="400" height="300" alt="Чёрная футболка оверсайз" loading="lazy" itemprop="thumbnailUrl">
         </a>
-        <link itmg src="images/gallery/mini-ryukzak-chernyj-gorodskoj.jpg" width="400" height="300" alt="Чёрный городской рюкзак" loading="lazy" itemprop="thumbnailUrl">
-        </a>
-        <link itemprop="contentUrl" href="https://oksanapolenkova46-hub.github.io/fladda/images/gallery/ryukzak-chernyj-gorodskoj.jpg">
-        <meta itemprop="name" content="Чёрный городской рюкзак">
-        <meta itemprop="description" content="Отделение для ноутбука 15 дюймов, водоотталкивающая ткань (пример)">
-        <meta itemprop="encodingFormat" content="image/jpeg">
-        <figcaption itemprop="caption">Чёрный рюкзак</figcaption>
-      </figure>
-      <figure class="gitem" itemscope itemtype="https://schema.org/ImageObject">
-        <a href="images/gallery/plakat-a2-news-board.jpg" data-lightbox="merch" title="Матовая бумага 200 г/м², размер 42 × 59,4 см (пример)">
-          <img src="images/gallery/mini-plakat-a2-news-board.jpg" width="400" height="300" alt="Постер формата А2 с логотипом News Board" loading="lazy" itemprop="thumbnailUrl">
-        </a>
-        <link itemprop="contentUrl" href="https://oksanapolenkova46-hub.github.io/fladda/images/gallery/plakat-a2-news-board.jpg">
-        <meta itemprop="name" content="Постер формата А2 с логотипом News Board">
-        <meta itemprop="description" content="Матовая бумага 200 г/м², размер 42 × 59,4 см (пример)">
-        <meta itemprop="encodingFormat" content="image/jpeg">
-        <figcaption itemprop="caption">Постер А2</figcaption>
-      </figure>
-      <figure class="gitem" itemscope itemtype="https://schema.org/ImageObject">
-        <a href="images/gallery/kruzhka-belaya-s-logotipom.jpg" data-lightbox="merch" title="Керамика, объём 330 мл, можно мыть в посудомойке (пример)">
-          <img src="images/gallery/mini-kruzhka-belaya-s-logotipom.jpg" width="400" height="300" alt="Белая кружка с логотипом News Board" loading="lazy" itemprop="thumbnailUrl">
-        </a>
-        <link itemprop="contentUrl" href="https://oksanapolenkova46-hub.github.io/fladda/images/gallery/kruzhka-belaya-s-logotipom.jpg">
-        <meta itemprop="name" content="Белая кружка с логотипом News Board">
-        <meta itemprop="description" content="Керамика, объём 330 мл, можно мыть в посудомойке (пример)">
-        <meta itemprop="encodingFormat" content="image/jpeg">
-        <figcaption itemprop="caption">Белая кружка</figcaption>
-      </figure>
-      <figure class="gitem" itemscope itemtype="https://schema.org/ImageObject">
-        <a href="images/gallery/nabor-stikerov-news-board.jpg" data-lightbox="merch" title="Десять виниловых наклеек, влагостойкие (пример)">
-          <img src="images/gallery/mini-nabor-stikerov-news-board.jpg" width="400" height="300" alt="Набор наклеек News Board" loading="lazy" itemprop="thumbnailUrl">
-        </a>
-        <link itemprop="contentUrl" href="https://oksanapolenkova46-hub.github.io/fladda/images/gallery/nabor-stikerov-news-board.jpg">
-        <meta itemprop="name" content="Набор наклеек News Board">
-        <meta itemprop="description" content="Десять виниловых наклеек, влагостойкие (пример)">
-        <meta itemprop="encodingFormat" content="image/jpeg">
-        <figcaption itemprop="caption">Набор наклеек</figcaption>
-      </figure>
-      <figure class="gitem" itemscope itemtype="https://schema.org/ImageObject">
-        <a href="images/gallery/braslet-silikonovyj-krasnyj.jpg" data-lightbox="merch" title="Мягкий силикон, один размер, надпись выдавлена (пример)">
-          <img src="images/gallery/mini-braslet-silikonovyj-krasnyj.jpg" width="400" height="300" alt="Красный силиконовый браслет" loading="lazy" itemprop="thumbnailUrl">
-        </a>
-        <link itemprop="contentUrl" href="https://oksanapolenkova46-hub.github.io/fladda/images/gallery/braslet-silikonovyj-krasnyj.jpg">
-        <meta itemprop="name" content="Красный силиконовый браслет">
-        <meta itemprop="description" content="Мягкий силикон, один размер, надпись выдавлена (пример)">
-        <meta itemprop="encodingFormat" content="image/jpeg">
-        <figcaption itemprop="caption">Красный браслет</figcaption>
-
+        <link itemprop="contentUrl" href="https://oksanapolenkova46-hub.github.io/fladda/images/gallery/futbolka-chernaya-oversize.jpg">
         <meta itemprop="name" content="Чёрная футболка оверсайз">
         <meta itemprop="description" content="Удлинённая модель с заниженной линией плеча (пример)">
         <meta itemprop="encodingFormat" content="image/jpeg">
@@ -392,11 +329,54 @@
       </figure>
       <figure class="gitem" itemscope itemtype="https://schema.org/ImageObject">
         <a href="images/gallery/ryukzak-chernyj-gorodskoj.jpg" data-lightbox="merch" title="Отделение для ноутбука 15 дюймов, водоотталкивающая ткань (пример)">
-          <i ImageObject - Schema.org Type schema.org ryukzak-chernyj-gorodskoj.jpg oksanapolenkova46-hub.github.ioemprop="contentUrl" href="https://oksanapolenkova46-hub.github.io/fladda/images/gallery/futbolka-chernaya-oversize.jpg">
-
-
-
-</figure>
+          <img src="images/gallery/mini-ryukzak-chernyj-gorodskoj.jpg" width="400" height="300" alt="Чёрный городской рюкзак" loading="lazy" itemprop="thumbnailUrl">
+        </a>
+        <link itemprop="contentUrl" href="https://oksanapolenkova46-hub.github.io/fladda/images/gallery/ryukzak-chernyj-gorodskoj.jpg">
+        <meta itemprop="name" content="Чёрный городской рюкзак">
+        <meta itemprop="description" content="Отделение для ноутбука 15 дюймов, водоотталкивающая ткань (пример)">
+        <meta itemprop="encodingFormat" content="image/jpeg">
+        <figcaption itemprop="caption">Чёрный рюкзак</figcaption>
+      </figure>
+      <figure class="gitem" itemscope itemtype="https://schema.org/ImageObject">
+        <a href="images/gallery/plakat-a2-news-board.jpg" data-lightbox="merch" title="Матовая бумага 200 г/м², размер 42 × 59,4 см (пример)">
+          <img src="images/gallery/mini-plakat-a2-news-board.jpg" width="400" height="300" alt="Постер формата А2 с логотипом News Board" loading="lazy" itemprop="thumbnailUrl">
+        </a>
+        <link itemprop="contentUrl" href="https://oksanapolenkova46-hub.github.io/fladda/images/gallery/plakat-a2-news-board.jpg">
+        <meta itemprop="name" content="Постер формата А2 с логотипом News Board">
+        <meta itemprop="description" content="Матовая бумага 200 г/м², размер 42 × 59,4 см (пример)">
+        <meta itemprop="encodingFormat" content="image/jpeg">
+        <figcaption itemprop="caption">Постер А2</figcaption>
+      </figure>
+      <figure class="gitem" itemscope itemtype="https://schema.org/ImageObject">
+        <a href="images/gallery/kruzhka-belaya-s-logotipom.jpg" data-lightbox="merch" title="Керамика, объём 330 мл, можно мыть в посудомойке (пример)">
+          <img src="images/gallery/mini-kruzhka-belaya-s-logotipom.jpg" width="400" height="300" alt="Белая кружка с логотипом News Board" loading="lazy" itemprop="thumbnailUrl">
+        </a>
+        <link itemprop="contentUrl" href="https://oksanapolenkova46-hub.github.io/fladda/images/gallery/kruzhka-belaya-s-logotipom.jpg">
+        <meta itemprop="name" content="Белая кружка с логотипом News Board">
+        <meta itemprop="description" content="Керамика, объём 330 мл, можно мыть в посудомойке (пример)">
+        <meta itemprop="encodingFormat" content="image/jpeg">
+        <figcaption itemprop="caption">Белая кружка</figcaption>
+      </figure>
+      <figure class="gitem" itemscope itemtype="https://schema.org/ImageObject">
+        <a href="images/gallery/nabor-stikerov-news-board.jpg" data-lightbox="merch" title="Десять виниловых наклеек, влагостойкие (пример)">
+          <img src="images/gallery/mini-nabor-stikerov-news-board.jpg" width="400" height="300" alt="Набор наклеек News Board" loading="lazy" itemprop="thumbnailUrl">
+        </a>
+        <link itemprop="contentUrl" href="https://oksanapolenkova46-hub.github.io/fladda/images/gallery/nabor-stikerov-news-board.jpg">
+        <meta itemprop="name" content="Набор наклеек News Board">
+        <meta itemprop="description" content="Десять виниловых наклеек, влагостойкие (пример)">
+        <meta itemprop="encodingFormat" content="image/jpeg">
+        <figcaption itemprop="caption">Набор наклеек</figcaption>
+      </figure>
+      <figure class="gitem" itemscope itemtype="https://schema.org/ImageObject">
+        <a href="images/gallery/braslet-silikonovyj-krasnyj.jpg" data-lightbox="merch" title="Мягкий силикон, один размер, надпись выдавлена (пример)">
+          <img src="images/gallery/mini-braslet-silikonovyj-krasnyj.jpg" width="400" height="300" alt="Красный силиконовый браслет" loading="lazy" itemprop="thumbnailUrl">
+        </a>
+        <link itemprop="contentUrl" href="https://oksanapolenkova46-hub.github.io/fladda/images/gallery/braslet-silikonovyj-krasnyj.jpg">
+        <meta itemprop="name" content="Красный силиконовый браслет">
+        <meta itemprop="description" content="Мягкий силикон, один размер, надпись выдавлена (пример)">
+        <meta itemprop="encodingFormat" content="image/jpeg">
+        <figcaption itemprop="caption">Красный браслет</figcaption>
+      </figure>
       <figure class="gitem" itemscope itemtype="https://schema.org/ImageObject">
         <a href="images/gallery/noski-polosatye-news-board.jpg" data-lightbox="merch" title="Хлопок с эластаном, размеры 38–45 (пример)">
           <img src="images/gallery/mini-noski-polosatye-news-board.jpg" width="400" height="300" alt="Полосатые носки с логотипом" loading="lazy" itemprop="thumbnailUrl">
@@ -459,11 +439,12 @@
     });
 })();
 </script>
-    <footer class="footer">
+<footer class="footer">
     <div class="container">
         <p>NEWS BOARD. — неофициальный новостной канал Gone.Fludd</p>
         <p>Сайт сделан фанатами. Не является официальным ресурсом артиста.</p>
-        <p>Так же ознакостесь с нашими драгоценными спонцерами, которые предоставили нам свою помощь в создании этого сайта: <a class="hatulka" href="https://daryuha.github.io/haha/index.html">хатулька</a></p>
+        <p>Также ознакомьтесь с нашими драгоценными спонсорами, которые помогли нам в создании этого сайта: <a class="hatulka" href="https://daryuha.github.io/haha/index.html">хатулька</a></p>
+        <p><a class="footer-link" href="https://natashaanata.github.io/baronessade/index.html" target="_blank" rel="noopener">new board kreed/sikyak</a></p>
     </div>
 </footer>
 </body>

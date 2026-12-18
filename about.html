@@ -123,23 +123,41 @@
         }
 
         /* подвал */
+        /* подвал */
         .footer {
-            background: #111;
-            color: #ccc;
-            text-align: center;
-            padding: 30px 0;
-            font-size: 14px;
+          background: #111;
+          color: #ccc;
+          text-align: center;
+          padding: 30px 0;
+          font-size: 14px;
+          line-height: 1.6;
         }
-        .hatulka,
-            .hatulka:visited,
-            .hatulka:hover{
-              color: inherit;
-              text-decoratiot: none;
-              cursor:text;
-}
+        .footer .container {
+          width: 1180px;
+          max-width: 95%;
+          margin: 0 auto;
+        }
+        .footer p { margin: 0 0 8px; }
+        .footer p:last-child { margin-bottom: 0; }
+        /* «хатулька» выглядит как обычный текст */
+        .footer .hatulka,
+        .footer .hatulka:visited,
+        .footer .hatulka:hover {
+          color: inherit;
+          text-decoration: none;
+          cursor: text;
+        }
+        /* обычная заметная ссылка */
+        .footer .footer-link,
+        .footer .footer-link:visited {
+          color: #fff;
+          text-decoration: underline;
+        }
+        .footer .footer-link:hover { color: #d4157a; }
+
 
         /* телефоны */
-        (max-width: 800px) {
+        @media (max-width: 800px) {
             .head-row {
                 flex-direction: column;
                 gap: 15px;
@@ -334,7 +352,8 @@
     <div class="container">
         <p>NEWS BOARD. — неофициальный новостной канал Gone.Fludd</p>
         <p>Сайт сделан фанатами. Не является официальным ресурсом артиста.</p>
-        <p>Так же ознакостесь с нашими драгоценными спонцерами, которые предоставили нам свою помощь в создании этого сайта: <a class="hatulka" href="https://daryuha.github.io/haha/index.html">хатулька</a></p>
+        <p>Также ознакомьтесь с нашими драгоценными спонсорами, которые помогли нам в создании этого сайта: <a class="hatulka" href="https://daryuha.github.io/haha/index.html">хатулька</a></p>
+        <p><a class="footer-link" href="https://natashaanata.github.io/baronessade/index.html" target="_blank" rel="noopener">new board kreed/sikyak</a></p>
     </div>
 </footer>
 
