@@ -163,6 +163,39 @@ svg { vertical-align: middle; }
   font-size:12px;
   font-weight:bold;
 }
+/* ---------- страница «О нас» ---------- */
+.about {
+  width: 800px;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 20px 0 60px;
+}
+.about h1 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 44px;
+  margin: 40px 0 20px;
+}
+.about h2 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 28px;
+  margin: 40px 0 10px;
+}
+.about p,
+.about li {
+  font-size: 18px;
+  line-height: 1.7;
+}
+.about p { margin: 0 0 16px; }
+.about ul { padding-left: 22px; margin: 0 0 16px; }
+.about li { margin-bottom: 8px; }
+.note {
+  border-left: 5px solid #d4157a;
+  background: #f6f6f6;
+  padding: 5px 20px;
+  margin: 20px 0;
+}
+.note p { margin: 12px 0; }
+
 /* подвал */
 .footer {
   background: #111;
@@ -196,6 +229,10 @@ svg { vertical-align: middle; }
 .footer .footer-link:hover { color: #d4157a; }
 
 /* ================= АДАПТАЦИЯ ================= */
+@media (max-width: 800px) {
+  .about h1 { font-size:34px; }
+}
+
 @media (max-width: 900px) {
   .page { padding:0 20px; }
   .left { gap:18px; }
