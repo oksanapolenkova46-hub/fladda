@@ -44,6 +44,7 @@ svg { vertical-align: middle; }
   padding:15px 0;
 }
 
+/* меню один в один как на странице "О нас" */
 .left {
   display:flex;
   flex-wrap:wrap;
@@ -162,6 +163,153 @@ svg { vertical-align: middle; }
   font-size:12px;
   font-weight:bold;
 }
+/* ---------- страница «Биография» ---------- */
+/* цветные блоки-заглушки вместо фотографий */
+.ph {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  color: #fff;
+  background-color: #8a8a8a;
+  background-image: repeating-linear-gradient(135deg, rgba(255,255,255,0.09) 0 14px, transparent 14px 28px);
+}
+.ph::after {
+  content: attr(data-label);
+  position: absolute;
+  left: 16px; bottom: 14px;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+.ph-wide { aspect-ratio: 16 / 10; }
+.ph-tall { aspect-ratio: 4 / 5; }
+.ph-pink   { background-color: #d4157a; }
+.ph-yellow { background-color: #e9a90c; }
+.ph-blue   { background-color: #2a6fb0; }
+.ph-red    { background-color: #c8352b; }
+.ph-green  { background-color: #2f5f5a; }
+.ph-brown  { background-color: #7a5a4a; }
+.ph-dark   { background-color: #1b1b1b; }
+/* когда вставите фото: <img class="bio-photo" src="..." alt="..."> */
+.bio-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+.bio-photo.ph-wide { aspect-ratio: 16 / 10; }
+
+.bio-hero {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 48px;
+  align-items: center;
+  padding: 40px 0 50px;
+}
+.kicker {
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #d4157a;
+  margin-bottom: 14px;
+}
+.bio-hero h1 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 84px;
+  line-height: 1;
+  margin-bottom: 22px;
+}
+.lead {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 22px;
+  line-height: 1.5;
+  margin-bottom: 30px;
+}
+.facts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-top: 2px solid #111;
+}
+.facts div {
+  padding: 14px 16px 14px 0;
+  border-bottom: 1px solid #ccc;
+}
+.facts dt {
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #777;
+  margin-bottom: 4px;
+}
+.facts dd { font-size: 16px; line-height: 1.4; }
+
+.chapter {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+  padding: 44px 0;
+  border-top: 1px solid #ccc;
+}
+.chapter.rev .chapter-media { order: -1; }
+.chapter-year {
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #d4157a;
+  margin-bottom: 10px;
+}
+.chapter h2 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 34px;
+  line-height: 1.15;
+  margin-bottom: 16px;
+}
+.chapter p { font-size: 18px; line-height: 1.7; margin-bottom: 14px; }
+.chapter p:last-child { margin-bottom: 0; }
+
+.bio-title {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 34px;
+  margin: 10px 0 24px;
+}
+.timeline {
+  list-style: none;
+  border-top: 2px solid #111;
+  margin-bottom: 50px;
+}
+.timeline li {
+  display: grid;
+  grid-template-columns: 170px 1fr;
+  gap: 24px;
+  padding: 16px 0;
+  border-bottom: 1px solid #ccc;
+  font-size: 17px;
+  line-height: 1.5;
+}
+.timeline b {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 20px;
+}
+.bio-gallery {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 50px;
+}
+.bio-gallery figure { flex: 1; }
+.bio-gallery figcaption {
+  font-size: 13px;
+  color: #555;
+  margin-top: 8px;
+}
+.bio-note { margin-bottom: 40px; }
+.bio-note a { text-decoration: underline; }
+
 /* ---------- страница «О нас» ---------- */
 .about {
   width: 800px;
@@ -228,6 +376,20 @@ svg { vertical-align: middle; }
 .footer .footer-link:hover { color: #d4157a; }
 
 /* ================= АДАПТАЦИЯ ================= */
+@media (max-width: 900px) {
+  .bio-hero h1 { font-size: 64px; }
+}
+@media (max-width: 800px) {
+  .bio-hero,
+  .chapter { grid-template-columns: 1fr; gap: 24px; }
+  .chapter.rev .chapter-media { order: 0; }
+  .bio-hero { padding-top: 24px; }
+  .bio-hero h1 { font-size: 48px; }
+  .lead { font-size: 19px; }
+  .facts { grid-template-columns: 1fr; }
+  .timeline li { grid-template-columns: 1fr; gap: 4px; }
+  .bio-gallery { flex-direction: column; }
+}
 @media (max-width: 800px) {
   .about h1 { font-size:34px; }
 }
