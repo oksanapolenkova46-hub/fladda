@@ -19,7 +19,7 @@ svg { vertical-align: middle; }
   position: sticky;
   top: 0;
   background: #fff;
-  z-index: 20;
+  z-index: 0;
 }
 
 .top {
@@ -44,7 +44,6 @@ svg { vertical-align: middle; }
   padding:15px 0;
 }
 
-/* меню один в один как на странице "О нас" */
 .left {
   display:flex;
   flex-wrap:wrap;
