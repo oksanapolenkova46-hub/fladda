@@ -19,7 +19,7 @@ svg { vertical-align: middle; }
   position: sticky;
   top: 0;
   background: #fff;
-  z-index: 0;
+  z-index: -1;
 }
 
 .top {
