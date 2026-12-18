@@ -163,6 +163,14 @@ svg { vertical-align: middle; }
   font-size:12px;
   font-weight:bold;
 }
+/* подвал */
+        .footer {
+            background: #111;
+            color: #ccc;
+            text-align: center;
+            padding: 30px 0;
+            font-size: 14px;
+        }
 
 /* ================= АДАПТАЦИЯ ================= */
 max-width: 900px {
