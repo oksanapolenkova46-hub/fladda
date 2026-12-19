@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Поиск по сайту | News Board</title>
+    <meta name="description" content="Поиск по сайту News Board: новости, биография, мерч и контакты.">
+    <meta name="robots" content="noindex">
+    <link rel="stylesheet" href="4.css">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="favicon-96x96.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="apple-icon-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="apple-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="apple-icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-icon-180x180.png">
+    <link rel="manifest" href="manifest.json">
+    <meta name="msapplication-TileColor" content="#111111">
+    <meta name="msapplication-TileImage" content="ms-icon-144x144.png">
+    <meta name="msapplication-config" content="browserconfig.xml">
+    <meta name="theme-color" content="#111111">
+    <script src="metrika.js" defer></script>
+    <script src="search-data.js" defer></script>
+    <script src="search.js" defer></script>
+</head>
+<body>
+<div class="page">
+  <header class="header">
+    <div class="top">
+      <form class="search" action="search.html" method="get" role="search">
+        <input type="search" name="q" placeholder="Поиск по сайту" aria-label="Поиск по сайту" autocomplete="off" required>
+        <button type="submit">Найти</button>
+      </form>
+      <a href="#">Вход / Регистрация</a>
+      <span>Язык: RU</span>
+    </div>
+    <div class="nav">
+      <div class="left">
+        <a href="index.html">ГЛАВНАЯ</a>
+        <a href="#">НОВОСТИ</a>
+        <a href="biography.html">БИОГРАФИЯ</a>
+        <a href="#">КОНЦЕРТЫ</a>
+        <a href="merch.html">МЕРЧ</a>
+        <a href="#">ТРЕКИ / АЛЬБОМЫ</a>
+        <a href="about.html">О НАС</a>
+      </div>
+      <a class="logo" href="index.html">NEWS BOARD.</a>
+      <div class="right">
+        <span>☰ ЕЩЁ</span>
+      </div>
+    </div>
+    <hr class="line">
+  </header>
+
+  <main>
+    <section class="about search-page">
+      <h1>Поиск по сайту</h1>
+      <form id="site-search" class="search search-big" action="search.html" method="get" role="search">
+        <input id="search-input" type="search" name="q" placeholder="Например: мерч, альбом, контакты" aria-label="Что искать" autocomplete="off" required>
+        <button type="submit">Найти</button>
+      </form>
+      <noscript><p>Для работы поиска нужен включённый JavaScript.</p></noscript>
+      <p id="search-info" aria-live="polite"></p>
+      <div id="search-results"></div>
+    </section>
+  </main>
+</div>
+
+<footer class="footer">
+    <div class="container">
+        <p>NEWS BOARD. — неофициальный новостной канал Gone.Fludd</p>
+        <p>Сайт сделан фанатами. Не является официальным ресурсом артиста.</p>
+        <p>Также ознакомьтесь с нашими драгоценными спонсорами, которые помогли нам в создании этого сайта: <a class="hatulka" href="https://daryuha.github.io/haha/index.html" target="_blank" rel="noopener">хатулька</a></p>
+        <p><a class="footer-link" href="https://natashaanata.github.io/baronessade/index.html" target="_blank" rel="noopener">new board kreed/sikyak</a></p>
+    </div>
+</footer>
+
+</body>
+</html>

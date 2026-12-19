@@ -4,7 +4,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>О нас | News Board</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="favicon-96x96.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="apple-icon-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="apple-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="apple-icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-icon-180x180.png">
+    <link rel="manifest" href="manifest.json">
+    <meta name="msapplication-TileColor" content="#111111">
+    <meta name="msapplication-TileImage" content="ms-icon-144x144.png">
+    <meta name="msapplication-config" content="browserconfig.xml">
+    <meta name="theme-color" content="#111111">
     <meta name="description" content="О проекте News Board: неофициальный новостной канал о Gone.Fludd. Контакты редакции, адрес и часы работы.">
+
     <link rel="stylesheet" href="4.css">
     <!-- Микроразметка (JSON-LD): Organization + LocalBusiness -->
     <script type="application/ld+json">
@@ -20,7 +35,11 @@
       "image": "https://oksanapolenkova46-hub.github.io/fladda/img/office.jpg",
       "description": "Неофициальный новостной канал, посвящённый певцу Gone.Fludd: новости, биография, концерты, мерч и музыка.",
       "email": "news.board@example.com",
-      "telephone": "+74950000000",
+      "telephone": [
+        "+74950000000",
+        "+74950000001",
+        "+79000000002"
+      ],
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "ул. Примерная, д. 1",
@@ -41,12 +60,73 @@
           "addressCountry": "RU"
         }
       },
-      "department": {
-        "@type": "Organization",
-        "name": "Редакция News Board",
-        "email": "news.board@example.com",
-        "telephone": "+74950000000"
-      }
+      "department": [
+        {
+          "@type": "Organization",
+          "name": "Редакция News Board",
+          "email": "news.board@example.com",
+          "telephone": "+74950000000",
+          "employee": {
+            "@type": "Person",
+            "name": "Иванова Мария Сергеевна",
+            "jobTitle": "главный редактор",
+            "email": "news.board@example.com",
+            "telephone": "+74950000000"
+          }
+        },
+        {
+          "@type": "Organization",
+          "name": "Отдел рекламы",
+          "email": "ads@example.com",
+          "telephone": "+74950000001",
+          "employee": {
+            "@type": "Person",
+            "name": "Петров Алексей Николаевич",
+            "jobTitle": "руководитель отдела рекламы",
+            "email": "ads@example.com",
+            "telephone": "+74950000001"
+          }
+        },
+        {
+          "@type": "Organization",
+          "name": "Техподдержка сайта",
+          "email": "support@example.com",
+          "telephone": "+79000000002",
+          "employee": {
+            "@type": "Person",
+            "name": "Кузнецова Елена Викторовна",
+            "jobTitle": "администратор сайта",
+            "email": "support@example.com",
+            "telephone": "+79000000002"
+          }
+        }
+      ],
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "editorial",
+          "telephone": "+74950000000",
+          "email": "news.board@example.com",
+          "areaServed": "RU",
+          "availableLanguage": "ru"
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "advertising",
+          "telephone": "+74950000001",
+          "email": "ads@example.com",
+          "areaServed": "RU",
+          "availableLanguage": "ru"
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "telephone": "+79000000002",
+          "email": "support@example.com",
+          "areaServed": "RU",
+          "availableLanguage": "ru"
+        }
+      ]
     },
     {
       "@type": "LocalBusiness",
@@ -55,10 +135,19 @@
       "url": "https://oksanapolenkova46-hub.github.io/fladda/about.html",
       "image": "https://oksanapolenkova46-hub.github.io/fladda/img/office.jpg",
       "logo": "https://oksanapolenkova46-hub.github.io/fladda/img/logo.png",
-      "telephone": "+74950000000",
+      "telephone": [
+        "+74950000000",
+        "+74950000001",
+        "+79000000002"
+      ],
       "email": "news.board@example.com",
       "description": "Новостная редакция: новости, концерты, афиша и музыка исполнителя Gone.Fludd.",
-      "knowsAbout": ["новости музыки", "концерты", "афиша", "биография артиста"],
+      "knowsAbout": [
+        "новости музыки",
+        "концерты",
+        "афиша",
+        "биография артиста"
+      ],
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "ул. Примерная, д. 1",
@@ -69,7 +158,13 @@
       },
       "openingHoursSpecification": {
         "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
         "opens": "10:00",
         "closes": "19:00"
       }
@@ -77,12 +172,18 @@
   ]
 }
 </script>
+    <script src="metrika.js" defer></script>
+    <script src="form.js" defer></script>
 </head>
 <body>
 <div class="page">
   <header class="header">
     <!-- верхняя полоска -->
     <div class="top">
+      <form class="search" action="search.html" method="get" role="search">
+        <input type="search" name="q" placeholder="Поиск по сайту" aria-label="Поиск по сайту" autocomplete="off" required>
+        <button type="submit">Найти</button>
+      </form>
       <a href="#">Вход / Регистрация</a>
       <span>Язык: RU</span>
     </div>
@@ -98,18 +199,30 @@
         <a class="current" href="about.html">О НАС</a>
       </div>
       <a class="logo" href="index.html">NEWS BOARD.</a>
+      <div class="right">
+        <span>☰ ЕЩЁ</span>
+      </div>
     </div>
     <hr class="line">
   </header>
+
   <main>
         <article class="about">
+
             <h1>О нас</h1>
+
             <p>News Board — неофициальный новостной канал, посвящённый певцу Gone.Fludd. Мы собрали в одном месте всё, что интересует слушателей: свежие новости, историю артиста, афишу выступлений, мерч и музыку. Проект сделан поклонниками для поклонников, поэтому здесь нет рекламных лозунгов и громких обещаний. Только то, что мы сами хотели бы найти на подобном сайте.</p>
+
             <h2>Зачем появился сайт</h2>
+
             <p>Информация об артисте обычно разбросана по социальным сетям, пабликам и видеоплатформам. Чтобы узнать о новом релизе, приходится листать несколько лент, а анонс тура легко пропустить среди сотен постов. Мы решили собрать главное на одной странице, оформить её как удобную газетную ленту и обновлять по мере появления новостей.</p>
+
             <p>Название News Board напоминает доску объявлений: подошёл, посмотрел и за минуту нашёл нужное. Именно такой простоты мы добивались, когда придумывали структуру сайта и рисовали первые макеты на бумаге.</p>
+
             <p>Наша цель проста: сделать так, чтобы любой слушатель, от случайного гостя до давнего фаната, мог за пару минут узнать, что происходит вокруг любимой музыки. Мы не гонимся за скоростью любой ценой и лучше выпустим заметку чуть позже, но с проверенными фактами.</p>
+
             <h2>Что можно найти на сайте</h2>
+
             <ul>
                 <li><b>Новости.</b> Главная страница открывается тремя заметками дня, а рядом лежит вкладка с популярными материалами. Полный архив собран в отдельной категории.</li>
                 <li><b>Биография.</b> Рассказ о пути артиста: с чего всё начиналось, как менялось звучание и чем он занят сейчас.</li>
@@ -117,39 +230,154 @@
                 <li><b>Мерч.</b> Каталог одежды и аксессуаров с корзиной, куда удобно складывать понравившееся.</li>
                 <li><b>Треки и альбомы.</b> Релизы по годам. Список песен раскрывается по нажатию, чтобы страница не превращалась в бесконечную простыню.</li>
             </ul>
+
             <h2>Как мы работаем</h2>
+
             <p>Каждая заметка проходит простую проверку. Мы сверяем дату, название и источник, а слухи отделяем от подтверждённых фактов. Если известие пока не подтверждено, так и пишем. Ошибки исправляем сразу, как только о них узнаём.</p>
+
             <p>Тексты мы пишем своими словами. Фотографии и обложки публикуем только со ссылкой на автора или первоисточник. Если кто-то из правообладателей попросит убрать материал, мы сделаем это без споров и долгих переписок.</p>
+
             <h2>Важная оговорка</h2>
+
             <div class="note">
                 <p>News Board не связан с самим артистом, его командой и лейблом. Мы не выступаем от их имени и не претендуем на официальный статус. Все названия, образы и произведения принадлежат их авторам.</p>
             </div>
+
             <h2>Наши принципы</h2>
+
             <p>Мы уважаем и артиста, и тех, кто его слушает. Поэтому в заметках нет оскорблений, сплетен о личной жизни и попыток нажиться на чужом имени. Заголовки пишем так, чтобы они отражали суть, а не заманивали кликом. Если в заголовке стоит вопрос, ответ на него вы найдёте в самой заметке.</p>
+
             <p>Мы не собираем лишних данных о посетителях. Форма регистрации просит только имя, почту и телефон, и нужна она лишь для оформления билетов.</p>
+
             <h2>Как пользоваться сайтом</h2>
+
             <p>Начните с главной страницы: там собраны самые свежие материалы. Меню в верхней части экрана ведёт в остальные разделы, а логотип в центре всегда возвращает назад. Если хотите узнать больше о конкретной новости, откройте раздел «Новости»: там каждая заметка показана полностью, с датой и рубрикой.</p>
+
             <p>Планируете поход на выступление? Загляните в афишу, выберите город и количество билетов, затем заполните короткую форму. После этого появится окно с подтверждением покупки.</p>
+
             <h2>Кто за этим стоит</h2>
+
             <p>Над сайтом работают поклонники творчества Gone.Fludd. Одни собирают новости и пишут заметки, другие рисуют макеты и верстают страницы. Сайт построен на HTML, CSS, JavaScript и PHP, поэтому любую деталь можно улучшить, если у читателей появятся хорошие идеи.</p>
+
             <p>Мы только начинаем и многое планируем добавить: подписку на рассылку, комментарии под заметками, фотогалерею с концертов и раздел с текстами интервью. Порядок зависит от того, чего больше всего захотят посетители.</p>
-            <h2>Контакты редакции</h2>
+
+            <h2 id="contacts">Контакты редакции</h2>
+
             <p>Нашли ошибку, хотите предложить тему или поделиться новостью? Напишите нам, мы читаем каждое письмо.</p>
-            <p><b>Адрес:</b> 101000, Москва, ул. Примерная, д. 1<br>
-            <b>Телефон:</b> +7 (495) 000-00-00<br>
-            <b>Почта:</b> news.board@example.com<br>
-            <b>Часы работы:</b> понедельник – пятница, 10:00–19:00</p>
+
+            <div class="contact-list">
+                <p><b>Адрес:</b> 101000, Москва, ул. Примерная, д. 1</p>
+                <p><b>Телефоны:</b><br>
+                <a href="tel:+74950000000">+7 (495) 000-00-00</a> — общий<br>
+                <a href="tel:+74950000001">+7 (495) 000-00-01</a> — рекламный отдел<br>
+                <a href="tel:+79000000002">+7 (900) 000-00-02</a> — WhatsApp и Telegram</p>
+                <p><b>Почта:</b> <a href="mailto:news.board@example.com">news.board@example.com</a></p>
+                <p><b>Часы работы:</b> понедельник – пятница, 10:00–19:00</p>
+            </div>
+
+            <!-- Карта. Чтобы показать свой адрес, найдите его на yandex.ru/maps, нажмите «Поделиться» → «Встроить карту» и замените src -->
+            <iframe class="map" title="Карта: офис News Board, Москва, ул. Примерная, д. 1" loading="lazy"
+                src="https://yandex.ru/map-widget/v1/?ll=37.617698%2C55.755864&amp;z=16&amp;pt=37.617698%2C55.755864%2Cpm2rdm"></iframe>
+            <p class="map-link"><a href="https://yandex.ru/maps/?ll=37.617698%2C55.755864&amp;z=16&amp;pt=37.617698%2C55.755864" target="_blank" rel="noopener">Открыть на Яндекс Картах</a></p>
+
+            <h3>Отделы и сотрудники</h3>
+
+            <div class="depts">
+                <div class="dept">
+                    <div class="ph ph-pink" data-label="Фото"></div>
+                    <div>
+                        <p class="dept-name">Редакция</p>
+                        <h4>Иванова Мария Сергеевна</h4>
+                        <p class="role">главный редактор</p>
+                        <p><a href="tel:+74950000000">+7 (495) 000-00-00</a></p>
+                        <p><a href="mailto:news.board@example.com">news.board@example.com</a></p>
+                    </div>
+                </div>
+                <div class="dept">
+                    <div class="ph ph-yellow" data-label="Фото"></div>
+                    <div>
+                        <p class="dept-name">Отдел рекламы</p>
+                        <h4>Петров Алексей Николаевич</h4>
+                        <p class="role">руководитель отдела</p>
+                        <p><a href="tel:+74950000001">+7 (495) 000-00-01</a></p>
+                        <p><a href="mailto:ads@example.com">ads@example.com</a></p>
+                    </div>
+                </div>
+                <div class="dept">
+                    <div class="ph ph-blue" data-label="Фото"></div>
+                    <div>
+                        <p class="dept-name">Техподдержка</p>
+                        <h4>Кузнецова Елена Викторовна</h4>
+                        <p class="role">администратор сайта</p>
+                        <p><a href="tel:+79000000002">+7 (900) 000-00-02</a></p>
+                        <p><a href="mailto:support@example.com">support@example.com</a></p>
+                    </div>
+                </div>
+            </div>
+
+            <h3 id="feedback-title">Форма обратной связи</h3>
+
+            <form id="feedback" class="form" novalidate data-endpoint="" aria-labelledby="feedback-title">
+                <div class="field" id="field-name">
+                    <label for="f-name">Имя *</label>
+                    <input id="f-name" name="name" type="text" autocomplete="name" aria-describedby="err-name">
+                    <div class="error" id="err-name" role="alert"></div>
+                </div>
+                <div class="field" id="field-email">
+                    <label for="f-email">Электронная почта *</label>
+                    <input id="f-email" name="email" type="email" autocomplete="email" placeholder="name@site.ru" aria-describedby="err-email">
+                    <div class="error" id="err-email" role="alert"></div>
+                </div>
+                <div class="field" id="field-phone">
+                    <label for="f-phone">Телефон (необязательно)</label>
+                    <input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (900) 000-00-00" aria-describedby="err-phone">
+                    <div class="error" id="err-phone" role="alert"></div>
+                </div>
+                <div class="field" id="field-topic">
+                    <label for="f-topic">Тема *</label>
+                    <select id="f-topic" name="topic" aria-describedby="err-topic">
+                        <option value="">Выберите тему…</option>
+                        <option>Предложить новость</option>
+                        <option>Сообщить об ошибке</option>
+                        <option>Реклама и сотрудничество</option>
+                        <option>Другое</option>
+                    </select>
+                    <div class="error" id="err-topic" role="alert"></div>
+                </div>
+                <div class="field" id="field-message">
+                    <label for="f-message">Сообщение *</label>
+                    <textarea id="f-message" name="message" aria-describedby="err-message msg-count"></textarea>
+                    <div class="counter" id="msg-count">0 / 1000</div>
+                    <div class="error" id="err-message" role="alert"></div>
+                </div>
+                <div class="hp" aria-hidden="true"><label>Не заполняйте это поле <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+                <div class="field field-check" id="field-consent">
+                    <label for="f-consent"><input id="f-consent" name="consent" type="checkbox" aria-describedby="err-consent"> <span>Я согласен(на) на обработку введённых данных для ответа на обращение *</span></label>
+                    <div class="error" id="err-consent" role="alert"></div>
+                </div>
+                <button class="btn-submit" type="submit">Отправить</button>
+                <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+            </form>
+
             <p>Спасибо, что заглянули на News Board. Надеемся, вам здесь понравится, и вы будете возвращаться за новыми заметками.</p>
+
+        <div class="share">
+              <span>Поделиться:</span>
+              <div class="ya-share2" data-curtain data-shape="round" data-lang="ru" data-services="vkontakte,telegram,whatsapp,odnoklassniki,viber"></div>
+            </div>
+            <script src="https://yastatic.net/share2/share.js" async></script>
         </article>
   </main>
 </div>
+
 <footer class="footer">
     <div class="container">
         <p>NEWS BOARD. — неофициальный новостной канал Gone.Fludd</p>
         <p>Сайт сделан фанатами. Не является официальным ресурсом артиста.</p>
-        <p>Также ознакомьтесь с нашими драгоценными спонсорами, которые помогли нам в создании этого сайта: <a class="hatulka" href="https://daryuha.github.io/haha/index.html">хатулька</a></p>
+        <p>Также ознакомьтесь с нашими драгоценными спонсорами, которые помогли нам в создании этого сайта: <a class="hatulka" href="https://daryuha.github.io/haha/index.html" target="_blank" rel="noopener">хатулька</a></p>
         <p><a class="footer-link" href="https://natashaanata.github.io/baronessade/index.html" target="_blank" rel="noopener">new board kreed/sikyak</a></p>
     </div>
 </footer>
+
 </body>
 </html>

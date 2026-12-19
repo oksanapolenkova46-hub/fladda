@@ -4,8 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Биография GONE.Fludd | News Board</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="favicon-96x96.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="apple-icon-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="apple-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="apple-icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-icon-180x180.png">
+    <link rel="manifest" href="manifest.json">
+    <meta name="msapplication-TileColor" content="#111111">
+    <meta name="msapplication-TileImage" content="ms-icon-144x144.png">
+    <meta name="msapplication-config" content="browserconfig.xml">
+    <meta name="theme-color" content="#111111">
     <meta name="description" content="Биография GONE.Fludd: настоящее имя, дата и место рождения, первые альбомы, мини-альбом «Суперчуитс» и важные даты. Неофициальный сайт News Board.">
     <link rel="stylesheet" href="4.css">
+
     <!-- Open Graph (ogp.me) -->
     <meta property="og:title" content="Биография GONE.Fludd | News Board">
     <meta property="og:type" content="website">
@@ -15,6 +30,7 @@
     <meta property="og:description" content="Биография GONE.Fludd: настоящее имя, дата и место рождения, первые альбомы, мини-альбом «Суперчуитс» и важные даты. Неофициальный сайт News Board.">
     <meta property="og:site_name" content="News Board">
     <meta property="og:locale" content="ru_RU">
+
     <!-- Микроразметка schema.org (JSON-LD): страница-профиль, персона, хлебные крошки -->
     <script type="application/ld+json">
 {
@@ -75,6 +91,7 @@
   ]
 }
     </script>
+    <script src="metrika.js" defer></script>
 </head>
 <body>
 <!--
@@ -87,6 +104,10 @@
   <header class="header">
     <!-- верхняя полоска -->
     <div class="top">
+      <form class="search" action="search.html" method="get" role="search">
+        <input type="search" name="q" placeholder="Поиск по сайту" aria-label="Поиск по сайту" autocomplete="off" required>
+        <button type="submit">Найти</button>
+      </form>
       <a href="#">Вход / Регистрация</a>
       <span>Язык: RU</span>
     </div>
@@ -102,9 +123,13 @@
         <a href="about.html">О НАС</a>
       </div>
       <a class="logo" href="index.html">NEWS BOARD.</a>
+      <div class="right">
+        <span>☰ ЕЩЁ</span>
+      </div>
     </div>
     <hr class="line">
   </header>
+
   <main>
     <!-- вступление -->
     <section class="bio-hero">
@@ -123,6 +148,7 @@
       </div>
       <div class="ph ph-pink ph-tall" data-label="Главное фото"></div>
     </section>
+
     <!-- главы -->
     <section class="chapter">
       <div class="chapter-text">
@@ -133,6 +159,7 @@
       </div>
       <div class="chapter-media"><div class="ph ph-blue ph-tall" data-label="Фото · детство"></div></div>
     </section>
+
     <section class="chapter rev">
       <div class="chapter-text">
         <p class="chapter-year">2015</p>
@@ -141,6 +168,7 @@
       </div>
       <div class="chapter-media"><div class="ph ph-yellow ph-tall" data-label="Фото · первые релизы"></div></div>
     </section>
+
     <section class="chapter">
       <div class="chapter-text">
         <p class="chapter-year">2018</p>
@@ -150,6 +178,7 @@
       </div>
       <div class="chapter-media"><div class="ph ph-red ph-tall" data-label="Фото · 2018"></div></div>
     </section>
+
     <section class="chapter rev">
       <div class="chapter-text">
         <p class="chapter-year">ноябрь 2018</p>
@@ -158,15 +187,17 @@
       </div>
       <div class="chapter-media"><div class="ph ph-green ph-tall" data-label="Фото · концерты"></div></div>
     </section>
+
     <section class="chapter">
       <div class="chapter-text">
         <p class="chapter-year">2026</p>
         <h2>Сегодня</h2>
         <p>В апреле 2026 года GONE.Fludd выступил на «Силе Звука» в московском клубе «Оригинал» вместе с Mirele, лампабиктом, мартином и другими артистами. Подписчики сервиса «Звук» попадали на мероприятие бесплатно.</p>
-        <p>Следите за новостями: свежие заметки появляются на <a href="index.html" style="text-decoration:underline">главной странице</a>.</p>
+        <p>Следите за новостями: свежие заметки появляются на <a href="index.html" target="_blank" rel="noopener">главной странице</a>.</p>
       </div>
       <div class="chapter-media"><div class="ph ph-dark ph-tall" data-label="Фото · сейчас"></div></div>
     </section>
+
     <!-- даты -->
     <h2 class="bio-title">Главные даты</h2>
     <ol class="timeline">
@@ -176,6 +207,7 @@
       <li><b>30 ноября 2018</b><span>Перенос концертов в Иркутске и Улан-Удэ</span></li>
       <li><b>Апрель 2026</b><span>Выступление на «Силе Звука» в клубе «Оригинал»</span></li>
     </ol>
+
     <!-- галерея -->
     <h2 class="bio-title">Фотографии</h2>
     <div class="bio-gallery">
@@ -183,18 +215,26 @@
       <figure><div class="ph ph-yellow ph-wide" data-label="Фото 2"></div><figcaption>Подпись ко второму фото</figcaption></figure>
       <figure><div class="ph ph-blue ph-wide" data-label="Фото 3"></div><figcaption>Подпись к третьему фото</figcaption></figure>
     </div>
+
     <div class="note bio-note">
-      <p>Факты собраны из открытых публикаций (Meduza, Radio1, Rambler, «Газета.Ru»). News Board — неофициальный сайт. Если заметили неточность, <a class="hatulka" href="about.html">напишите нам</a>.</p>
+      <p>Факты собраны из открытых публикаций (Meduza, Radio1, Rambler, «Газета.Ru»). News Board — неофициальный сайт. Если заметили неточность, <a href="about.html#contacts" target="_blank" rel="noopener">напишите нам</a>.</p>
     </div>
+      <div class="share">
+      <span>Поделиться:</span>
+      <div class="ya-share2" data-curtain data-shape="round" data-lang="ru" data-services="vkontakte,telegram,whatsapp,odnoklassniki,viber"></div>
+    </div>
+    <script src="https://yastatic.net/share2/share.js" async></script>
   </main>
 </div>
+
 <footer class="footer">
     <div class="container">
         <p>NEWS BOARD. — неофициальный новостной канал Gone.Fludd</p>
         <p>Сайт сделан фанатами. Не является официальным ресурсом артиста.</p>
-        <p>Также ознакомьтесь с нашими драгоценными спонсорами, которые помогли нам в создании этого сайта: <a class="hatulka" href="https://daryuha.github.io/haha/index.html">хатулька</a></p>
+        <p>Также ознакомьтесь с нашими драгоценными спонсорами, которые помогли нам в создании этого сайта: <a class="hatulka" href="https://daryuha.github.io/haha/index.html" target="_blank" rel="noopener">хатулька</a></p>
         <p><a class="footer-link" href="https://natashaanata.github.io/baronessade/index.html" target="_blank" rel="noopener">new board kreed/sikyak</a></p>
     </div>
 </footer>
+
 </body>
 </html>

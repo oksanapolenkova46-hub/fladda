@@ -4,6 +4,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Страница не найдена | News Board</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="favicon-96x96.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="apple-icon-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="apple-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="apple-icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-icon-180x180.png">
+    <link rel="manifest" href="manifest.json">
+    <meta name="msapplication-TileColor" content="#111111">
+    <meta name="msapplication-TileImage" content="ms-icon-144x144.png">
+    <meta name="msapplication-config" content="browserconfig.xml">
+    <meta name="theme-color" content="#111111">
 
     <style>
         * { margin:0; padding:0; box-sizing:border-box; }
@@ -172,7 +186,15 @@
             .error-code { font-size:110px; }
             .btn { margin:5px; }
         }
+    
+        /* поиск на странице 404 */
+        .s404 { display:flex; max-width:420px; margin:0 auto 24px; }
+        .s404 input { flex:1; padding:12px 14px; border:1px solid #111; border-right:none; border-radius:0; font:inherit; font-size:16px; }
+        .s404 input:focus { outline:2px solid #d4157a; outline-offset:-2px; }
+        .s404 button { padding:12px 20px; border:1px solid #111; border-radius:0; background:#111; color:#fff; font:inherit; font-size:13px; font-weight:bold; text-transform:uppercase; cursor:pointer; }
+        .s404 button:hover { background:#d4157a; border-color:#d4157a; }
     </style>
+    <script src="metrika.js" defer></script>
 </head>
 <body>
 <div class="page">
@@ -213,6 +235,10 @@
     <p class="error-code">404</p>
     <h1 class="error-title">Страница не найдена</h1>
     <p class="error-text">Такой страницы нет или её уже убрали. Вернись на главную или загляни в раздел «О нас».</p>
+    <form class="s404" action="search.html" method="get" role="search">
+      <input type="search" name="q" placeholder="Поиск по сайту" aria-label="Поиск по сайту" required>
+      <button type="submit">Найти</button>
+    </form>
     <a class="btn" href="index.html">НА ГЛАВНУЮ</a>
     <a class="btn light" href="about.html">О НАС</a>
   </main>
@@ -224,7 +250,7 @@
     <div class="container">
         <p>NEWS BOARD. — неофициальный новостной канал Gone.Fludd</p>
         <p>Сайт сделан фанатами. Не является официальным ресурсом артиста.</p>
-        <p>Также ознакомьтесь с нашими драгоценными спонсорами, которые помогли нам в создании этого сайта: <a class="hatulka" href="https://daryuha.github.io/haha/index.html">хатулька</a></p>
+        <p>Также ознакомьтесь с нашими драгоценными спонсорами, которые помогли нам в создании этого сайта: <a class="hatulka" href="https://daryuha.github.io/haha/index.html" target="_blank" rel="noopener">хатулька</a></p>
         <p><a class="footer-link" href="https://natashaanata.github.io/baronessade/index.html" target="_blank" rel="noopener">new board kreed/sikyak</a></p>
     </div>
 </footer>
